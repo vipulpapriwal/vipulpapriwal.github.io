@@ -41,7 +41,8 @@
 <a class="skip" href="#main">Skip to the work</a>
 <header class="bar">
   <a class="mark" href="#top" aria-label="VP, Vipul Papriwal, back to top">VP</a>
-  <nav aria-label="Sections"><ul><li><a href="#ebg"><span>01</span> eBhagavadGeeta</a></li><li><a href="#bh"><span>02</span> bhāratamverse</a></li><li><a href="#ps"><span>03</span> Psych Sync</a></li><li><a href="#photo"><span>04</span> Photography</a></li><li><a href="#about">About</a></li><li><a href="#contact">Contact</a></li></ul></nav>
+  <button type="button" class="menu-btn" aria-expanded="false" aria-controls="section-nav">Menu</button>
+  <nav id="section-nav" aria-label="Sections"><ul><li><a href="#ebg"><span>01</span> eBhagavadGeeta</a></li><li><a href="#bh"><span>02</span> bhāratamverse</a></li><li><a href="#ps"><span>03</span> Psych Sync</a></li><li><a href="#photo"><span>04</span> Photography</a></li><li><a href="#about">About</a></li><li><a href="#contact">Contact</a></li></ul></nav>
   <div class="view-toggle" role="group" aria-label="3D gallery / Grid">
     <button type="button" id="view-grid" aria-pressed="true">Grid</button>
     <button type="button" id="view-3d" aria-pressed="false">3D gallery</button>
@@ -90,13 +91,19 @@
 <div class="row">
 <figure class="piece" style="--r:0.8003">
   <button class="open" type="button" id="p-ebg-01" data-id="p-ebg-01" data-section="ebg" data-order="1" data-num="01" data-title="Wrong battlefield" data-alt="A carved stone head opens to reveal a miniature Kurukshetra inside, Krishna and Arjuna on a chariot, tiny scholars studying it from below." data-full="img/ebhagavadgeeta/01-wrong-battlefield.webp" data-thumb="img/ebhagavadgeeta/01-wrong-battlefield-600.webp" data-w="1122" data-h="1402" aria-label="Open “Wrong battlefield” larger">
-    <img src="img/ebhagavadgeeta/01-wrong-battlefield-600.webp" srcset="img/ebhagavadgeeta/01-wrong-battlefield-600.webp 480w, img/ebhagavadgeeta/01-wrong-battlefield.webp 1122w" sizes="(max-width: 760px) 46vw, (min-width: 1400px) 620px, 42vw" width="1122" height="1402" alt="A carved stone head opens to reveal a miniature Kurukshetra inside, Krishna and Arjuna on a chariot, tiny scholars studying it from below." loading="lazy" decoding="async">
+    <picture>
+      <source media="(max-width: 760px), (hover: none) and (pointer: coarse)" srcset="img/ebhagavadgeeta/01-wrong-battlefield-600.webp">
+      <img src="img/ebhagavadgeeta/01-wrong-battlefield-600.webp" srcset="img/ebhagavadgeeta/01-wrong-battlefield-600.webp 480w, img/ebhagavadgeeta/01-wrong-battlefield.webp 1122w" sizes="(max-width: 760px) 46vw, (min-width: 1400px) 620px, 42vw" width="1122" height="1402" alt="A carved stone head opens to reveal a miniature Kurukshetra inside, Krishna and Arjuna on a chariot, tiny scholars studying it from below." loading="lazy" decoding="async">
+    </picture>
   </button>
   <figcaption><span class="n">01</span> Wrong battlefield</figcaption>
 </figure>
 <figure class="piece" style="--r:0.7583">
   <button class="open" type="button" id="p-ebg-02" data-id="p-ebg-02" data-section="ebg" data-order="2" data-num="02" data-title="The war wasn’t the problem" data-alt="A warm miniature diorama of two armies facing each other, a single chariot with white horses stopped in the middle of the field." data-full="img/ebhagavadgeeta/02-the-war-wasnt-the-problem.webp" data-thumb="img/ebhagavadgeeta/02-the-war-wasnt-the-problem-600.webp" data-w="1092" data-h="1440" aria-label="Open “The war wasn’t the problem” larger">
-    <img src="img/ebhagavadgeeta/02-the-war-wasnt-the-problem-600.webp" srcset="img/ebhagavadgeeta/02-the-war-wasnt-the-problem-600.webp 455w, img/ebhagavadgeeta/02-the-war-wasnt-the-problem.webp 1092w" sizes="(max-width: 760px) 46vw, (min-width: 1400px) 620px, 42vw" width="1092" height="1440" alt="A warm miniature diorama of two armies facing each other, a single chariot with white horses stopped in the middle of the field." loading="lazy" decoding="async">
+    <picture>
+      <source media="(max-width: 760px), (hover: none) and (pointer: coarse)" srcset="img/ebhagavadgeeta/02-the-war-wasnt-the-problem-600.webp">
+      <img src="img/ebhagavadgeeta/02-the-war-wasnt-the-problem-600.webp" srcset="img/ebhagavadgeeta/02-the-war-wasnt-the-problem-600.webp 455w, img/ebhagavadgeeta/02-the-war-wasnt-the-problem.webp 1092w" sizes="(max-width: 760px) 46vw, (min-width: 1400px) 620px, 42vw" width="1092" height="1440" alt="A warm miniature diorama of two armies facing each other, a single chariot with white horses stopped in the middle of the field." loading="lazy" decoding="async">
+    </picture>
   </button>
   <figcaption><span class="n">02</span> The war wasn’t the problem</figcaption>
 </figure>
@@ -104,13 +111,19 @@
 <div class="row">
 <figure class="piece" style="--r:0.7500">
   <button class="open" type="button" id="p-ebg-03" data-id="p-ebg-03" data-section="ebg" data-order="3" data-num="03" data-title="The Gita isn’t a book" data-alt="An open Mahabharata whose pages become a diorama battlefield, with a smaller Bhagavad Gita open inside it." data-full="img/ebhagavadgeeta/03-the-gita-isnt-a-book.webp" data-thumb="img/ebhagavadgeeta/03-the-gita-isnt-a-book-600.webp" data-w="1086" data-h="1448" aria-label="Open “The Gita isn’t a book” larger">
-    <img src="img/ebhagavadgeeta/03-the-gita-isnt-a-book-600.webp" srcset="img/ebhagavadgeeta/03-the-gita-isnt-a-book-600.webp 450w, img/ebhagavadgeeta/03-the-gita-isnt-a-book.webp 1086w" sizes="(max-width: 760px) 46vw, (min-width: 1400px) 620px, 42vw" width="1086" height="1448" alt="An open Mahabharata whose pages become a diorama battlefield, with a smaller Bhagavad Gita open inside it." loading="lazy" decoding="async">
+    <picture>
+      <source media="(max-width: 760px), (hover: none) and (pointer: coarse)" srcset="img/ebhagavadgeeta/03-the-gita-isnt-a-book-600.webp">
+      <img src="img/ebhagavadgeeta/03-the-gita-isnt-a-book-600.webp" srcset="img/ebhagavadgeeta/03-the-gita-isnt-a-book-600.webp 450w, img/ebhagavadgeeta/03-the-gita-isnt-a-book.webp 1086w" sizes="(max-width: 760px) 46vw, (min-width: 1400px) 620px, 42vw" width="1086" height="1448" alt="An open Mahabharata whose pages become a diorama battlefield, with a smaller Bhagavad Gita open inside it." loading="lazy" decoding="async">
+    </picture>
   </button>
   <figcaption><span class="n">03</span> The Gita isn’t a book</figcaption>
 </figure>
 <figure class="piece" style="--r:0.7500">
   <button class="open" type="button" id="p-ebg-04" data-id="p-ebg-04" data-section="ebg" data-order="4" data-num="04" data-title="The author problem" data-alt="Vyasa writing at a desk, surrounded by glowing scroll panels for the Vedas, Upanishads, Itihasas and oral traditions." data-full="img/ebhagavadgeeta/04-the-author-problem.webp" data-thumb="img/ebhagavadgeeta/04-the-author-problem-600.webp" data-w="1086" data-h="1448" aria-label="Open “The author problem” larger">
-    <img src="img/ebhagavadgeeta/04-the-author-problem-600.webp" srcset="img/ebhagavadgeeta/04-the-author-problem-600.webp 450w, img/ebhagavadgeeta/04-the-author-problem.webp 1086w" sizes="(max-width: 760px) 46vw, (min-width: 1400px) 620px, 42vw" width="1086" height="1448" alt="Vyasa writing at a desk, surrounded by glowing scroll panels for the Vedas, Upanishads, Itihasas and oral traditions." loading="lazy" decoding="async">
+    <picture>
+      <source media="(max-width: 760px), (hover: none) and (pointer: coarse)" srcset="img/ebhagavadgeeta/04-the-author-problem-600.webp">
+      <img src="img/ebhagavadgeeta/04-the-author-problem-600.webp" srcset="img/ebhagavadgeeta/04-the-author-problem-600.webp 450w, img/ebhagavadgeeta/04-the-author-problem.webp 1086w" sizes="(max-width: 760px) 46vw, (min-width: 1400px) 620px, 42vw" width="1086" height="1448" alt="Vyasa writing at a desk, surrounded by glowing scroll panels for the Vedas, Upanishads, Itihasas and oral traditions." loading="lazy" decoding="async">
+    </picture>
   </button>
   <figcaption><span class="n">04</span> The author problem</figcaption>
 </figure>
@@ -118,13 +131,19 @@
 <div class="row">
 <figure class="piece" style="--r:0.7500">
   <button class="open" type="button" id="p-ebg-05" data-id="p-ebg-05" data-section="ebg" data-order="5" data-num="05" data-title="eBhagavadGeeta" data-alt="A giant stone profile of Krishna looms over Arjuna, who kneels on a dark ridge with a red scarf blowing, a battlefield of banners below." data-full="img/ebhagavadgeeta/05-ebhagavadgeeta-poster.webp" data-thumb="img/ebhagavadgeeta/05-ebhagavadgeeta-poster-600.webp" data-w="1086" data-h="1448" aria-label="Open “eBhagavadGeeta” larger">
-    <img src="img/ebhagavadgeeta/05-ebhagavadgeeta-poster-600.webp" srcset="img/ebhagavadgeeta/05-ebhagavadgeeta-poster-600.webp 450w, img/ebhagavadgeeta/05-ebhagavadgeeta-poster.webp 1086w" sizes="(max-width: 760px) 46vw, (min-width: 1400px) 620px, 42vw" width="1086" height="1448" alt="A giant stone profile of Krishna looms over Arjuna, who kneels on a dark ridge with a red scarf blowing, a battlefield of banners below." loading="lazy" decoding="async">
+    <picture>
+      <source media="(max-width: 760px), (hover: none) and (pointer: coarse)" srcset="img/ebhagavadgeeta/05-ebhagavadgeeta-poster-600.webp">
+      <img src="img/ebhagavadgeeta/05-ebhagavadgeeta-poster-600.webp" srcset="img/ebhagavadgeeta/05-ebhagavadgeeta-poster-600.webp 450w, img/ebhagavadgeeta/05-ebhagavadgeeta-poster.webp 1086w" sizes="(max-width: 760px) 46vw, (min-width: 1400px) 620px, 42vw" width="1086" height="1448" alt="A giant stone profile of Krishna looms over Arjuna, who kneels on a dark ridge with a red scarf blowing, a battlefield of banners below." loading="lazy" decoding="async">
+    </picture>
   </button>
   <figcaption><span class="n">05</span> eBhagavadGeeta</figcaption>
 </figure>
 <figure class="piece" style="--r:0.6667">
   <button class="open" type="button" id="p-ebg-06" data-id="p-ebg-06" data-section="ebg" data-order="6" data-num="06" data-title="The old book" data-alt="An ancient leather-bound book with a golden lotus emblem rests on stone, candles glowing in the dark behind it." data-full="img/ebhagavadgeeta/06-the-old-book.webp" data-thumb="img/ebhagavadgeeta/06-the-old-book-600.webp" data-w="832" data-h="1248" aria-label="Open “The old book” larger">
-    <img src="img/ebhagavadgeeta/06-the-old-book-600.webp" srcset="img/ebhagavadgeeta/06-the-old-book-600.webp 400w, img/ebhagavadgeeta/06-the-old-book.webp 832w" sizes="(max-width: 760px) 46vw, (min-width: 1400px) 620px, 42vw" width="832" height="1248" alt="An ancient leather-bound book with a golden lotus emblem rests on stone, candles glowing in the dark behind it." loading="lazy" decoding="async">
+    <picture>
+      <source media="(max-width: 760px), (hover: none) and (pointer: coarse)" srcset="img/ebhagavadgeeta/06-the-old-book-600.webp">
+      <img src="img/ebhagavadgeeta/06-the-old-book-600.webp" srcset="img/ebhagavadgeeta/06-the-old-book-600.webp 400w, img/ebhagavadgeeta/06-the-old-book.webp 832w" sizes="(max-width: 760px) 46vw, (min-width: 1400px) 620px, 42vw" width="832" height="1248" alt="An ancient leather-bound book with a golden lotus emblem rests on stone, candles glowing in the dark behind it." loading="lazy" decoding="async">
+    </picture>
   </button>
   <figcaption><span class="n">06</span> The old book</figcaption>
 </figure>
@@ -132,13 +151,19 @@
 <div class="row">
 <figure class="piece" style="--r:0.7500">
   <button class="open" type="button" id="p-ebg-07" data-id="p-ebg-07" data-section="ebg" data-order="7" data-num="07" data-title="Chariot at the crossroads" data-alt="A wooden chariot stands in the middle of a modern Indian traffic junction, cars, trucks and a flyover all around it." data-full="img/ebhagavadgeeta/07-chariot-at-the-crossroads.webp" data-thumb="img/ebhagavadgeeta/07-chariot-at-the-crossroads-600.webp" data-w="1086" data-h="1448" aria-label="Open “Chariot at the crossroads” larger">
-    <img src="img/ebhagavadgeeta/07-chariot-at-the-crossroads-600.webp" srcset="img/ebhagavadgeeta/07-chariot-at-the-crossroads-600.webp 450w, img/ebhagavadgeeta/07-chariot-at-the-crossroads.webp 1086w" sizes="(max-width: 760px) 46vw, (min-width: 1400px) 620px, 42vw" width="1086" height="1448" alt="A wooden chariot stands in the middle of a modern Indian traffic junction, cars, trucks and a flyover all around it." loading="lazy" decoding="async">
+    <picture>
+      <source media="(max-width: 760px), (hover: none) and (pointer: coarse)" srcset="img/ebhagavadgeeta/07-chariot-at-the-crossroads-600.webp">
+      <img src="img/ebhagavadgeeta/07-chariot-at-the-crossroads-600.webp" srcset="img/ebhagavadgeeta/07-chariot-at-the-crossroads-600.webp 450w, img/ebhagavadgeeta/07-chariot-at-the-crossroads.webp 1086w" sizes="(max-width: 760px) 46vw, (min-width: 1400px) 620px, 42vw" width="1086" height="1448" alt="A wooden chariot stands in the middle of a modern Indian traffic junction, cars, trucks and a flyover all around it." loading="lazy" decoding="async">
+    </picture>
   </button>
   <figcaption><span class="n">07</span> Chariot at the crossroads</figcaption>
 </figure>
 <figure class="piece" style="--r:0.8003">
   <button class="open" type="button" id="p-ebg-08" data-id="p-ebg-08" data-section="ebg" data-order="8" data-num="08" data-title="Not all time moves equally" data-alt="A small figure stands at the centre of a room of giant antique clocks, a glowing doorway ahead. Text: GITA.EXE, coming soon." data-full="img/ebhagavadgeeta/08-not-all-time-moves-equally.webp" data-thumb="img/ebhagavadgeeta/08-not-all-time-moves-equally-600.webp" data-w="1122" data-h="1402" aria-label="Open “Not all time moves equally” larger">
-    <img src="img/ebhagavadgeeta/08-not-all-time-moves-equally-600.webp" srcset="img/ebhagavadgeeta/08-not-all-time-moves-equally-600.webp 480w, img/ebhagavadgeeta/08-not-all-time-moves-equally.webp 1122w" sizes="(max-width: 760px) 46vw, (min-width: 1400px) 620px, 42vw" width="1122" height="1402" alt="A small figure stands at the centre of a room of giant antique clocks, a glowing doorway ahead. Text: GITA.EXE, coming soon." loading="lazy" decoding="async">
+    <picture>
+      <source media="(max-width: 760px), (hover: none) and (pointer: coarse)" srcset="img/ebhagavadgeeta/08-not-all-time-moves-equally-600.webp">
+      <img src="img/ebhagavadgeeta/08-not-all-time-moves-equally-600.webp" srcset="img/ebhagavadgeeta/08-not-all-time-moves-equally-600.webp 480w, img/ebhagavadgeeta/08-not-all-time-moves-equally.webp 1122w" sizes="(max-width: 760px) 46vw, (min-width: 1400px) 620px, 42vw" width="1122" height="1402" alt="A small figure stands at the centre of a room of giant antique clocks, a glowing doorway ahead. Text: GITA.EXE, coming soon." loading="lazy" decoding="async">
+    </picture>
   </button>
   <figcaption><span class="n">08</span> Not all time moves equally</figcaption>
 </figure>
@@ -146,13 +171,19 @@
 <div class="row">
 <figure class="piece" style="--r:0.6667">
   <button class="open" type="button" id="p-ebg-09" data-id="p-ebg-09" data-section="ebg" data-order="9" data-num="09" data-title="Why does this book keep appearing?" data-alt="A grand library diorama where one glowing book sits under a bell jar, generations of readers gathered around it." data-full="img/ebhagavadgeeta/09-why-does-this-book-keep-appearing.webp" data-thumb="img/ebhagavadgeeta/09-why-does-this-book-keep-appearing-600.webp" data-w="1024" data-h="1536" aria-label="Open “Why does this book keep appearing?” larger">
-    <img src="img/ebhagavadgeeta/09-why-does-this-book-keep-appearing-600.webp" srcset="img/ebhagavadgeeta/09-why-does-this-book-keep-appearing-600.webp 400w, img/ebhagavadgeeta/09-why-does-this-book-keep-appearing.webp 1024w" sizes="(max-width: 760px) 46vw, (min-width: 1400px) 620px, 42vw" width="1024" height="1536" alt="A grand library diorama where one glowing book sits under a bell jar, generations of readers gathered around it." loading="lazy" decoding="async">
+    <picture>
+      <source media="(max-width: 760px), (hover: none) and (pointer: coarse)" srcset="img/ebhagavadgeeta/09-why-does-this-book-keep-appearing-600.webp">
+      <img src="img/ebhagavadgeeta/09-why-does-this-book-keep-appearing-600.webp" srcset="img/ebhagavadgeeta/09-why-does-this-book-keep-appearing-600.webp 400w, img/ebhagavadgeeta/09-why-does-this-book-keep-appearing.webp 1024w" sizes="(max-width: 760px) 46vw, (min-width: 1400px) 620px, 42vw" width="1024" height="1536" alt="A grand library diorama where one glowing book sits under a bell jar, generations of readers gathered around it." loading="lazy" decoding="async">
+    </picture>
   </button>
   <figcaption><span class="n">09</span> Why does this book keep appearing?</figcaption>
 </figure>
 <figure class="piece wide" style="--r:1.2496">
   <button class="open" type="button" id="p-ebg-10" data-id="p-ebg-10" data-section="ebg" data-order="10" data-num="10" data-title="Reincarnation lost and found" data-alt="A busy miniature office for souls changing bodies, check-in counters and luggage, with a sign quoting Bhagavad Gita 2.20." data-full="img/ebhagavadgeeta/10-reincarnation-lost-and-found.webp" data-thumb="img/ebhagavadgeeta/10-reincarnation-lost-and-found-600.webp" data-w="1402" data-h="1122" aria-label="Open “Reincarnation lost and found” larger">
-    <img src="img/ebhagavadgeeta/10-reincarnation-lost-and-found-600.webp" srcset="img/ebhagavadgeeta/10-reincarnation-lost-and-found-600.webp 600w, img/ebhagavadgeeta/10-reincarnation-lost-and-found.webp 1402w" sizes="(max-width: 760px) 46vw, (min-width: 1400px) 620px, 42vw" width="1402" height="1122" alt="A busy miniature office for souls changing bodies, check-in counters and luggage, with a sign quoting Bhagavad Gita 2.20." loading="lazy" decoding="async">
+    <picture>
+      <source media="(max-width: 760px), (hover: none) and (pointer: coarse)" srcset="img/ebhagavadgeeta/10-reincarnation-lost-and-found-600.webp">
+      <img src="img/ebhagavadgeeta/10-reincarnation-lost-and-found-600.webp" srcset="img/ebhagavadgeeta/10-reincarnation-lost-and-found-600.webp 600w, img/ebhagavadgeeta/10-reincarnation-lost-and-found.webp 1402w" sizes="(max-width: 760px) 46vw, (min-width: 1400px) 620px, 42vw" width="1402" height="1122" alt="A busy miniature office for souls changing bodies, check-in counters and luggage, with a sign quoting Bhagavad Gita 2.20." loading="lazy" decoding="async">
+    </picture>
   </button>
   <figcaption><span class="n">10</span> Reincarnation lost and found</figcaption>
 </figure>
@@ -160,13 +191,19 @@
 <div class="row">
 <figure class="piece wide" style="--r:1.2496">
   <button class="open" type="button" id="p-ebg-11" data-id="p-ebg-11" data-section="ebg" data-order="11" data-num="11" data-title="The Ego Gym" data-alt="Clay figures lift weights labelled with ego and pride in a cluttered miniature gym, signs reading ‘soul lifts light’." data-full="img/ebhagavadgeeta/11-the-ego-gym.webp" data-thumb="img/ebhagavadgeeta/11-the-ego-gym-600.webp" data-w="1402" data-h="1122" aria-label="Open “The Ego Gym” larger">
-    <img src="img/ebhagavadgeeta/11-the-ego-gym-600.webp" srcset="img/ebhagavadgeeta/11-the-ego-gym-600.webp 600w, img/ebhagavadgeeta/11-the-ego-gym.webp 1402w" sizes="(max-width: 760px) 46vw, (min-width: 1400px) 620px, 42vw" width="1402" height="1122" alt="Clay figures lift weights labelled with ego and pride in a cluttered miniature gym, signs reading ‘soul lifts light’." loading="lazy" decoding="async">
+    <picture>
+      <source media="(max-width: 760px), (hover: none) and (pointer: coarse)" srcset="img/ebhagavadgeeta/11-the-ego-gym-600.webp">
+      <img src="img/ebhagavadgeeta/11-the-ego-gym-600.webp" srcset="img/ebhagavadgeeta/11-the-ego-gym-600.webp 600w, img/ebhagavadgeeta/11-the-ego-gym.webp 1402w" sizes="(max-width: 760px) 46vw, (min-width: 1400px) 620px, 42vw" width="1402" height="1122" alt="Clay figures lift weights labelled with ego and pride in a cluttered miniature gym, signs reading ‘soul lifts light’." loading="lazy" decoding="async">
+    </picture>
   </button>
   <figcaption><span class="n">11</span> The Ego Gym</figcaption>
 </figure>
 <figure class="piece wide" style="--r:1.2496">
   <button class="open" type="button" id="p-ebg-12" data-id="p-ebg-12" data-section="ebg" data-order="12" data-num="12" data-title="Future rehearsal theater" data-alt="A tiny audience watches a stage where a worried figure rehearses worst-case futures under a storm cloud." data-full="img/ebhagavadgeeta/12-future-rehearsal-theater.webp" data-thumb="img/ebhagavadgeeta/12-future-rehearsal-theater-600.webp" data-w="1402" data-h="1122" aria-label="Open “Future rehearsal theater” larger">
-    <img src="img/ebhagavadgeeta/12-future-rehearsal-theater-600.webp" srcset="img/ebhagavadgeeta/12-future-rehearsal-theater-600.webp 600w, img/ebhagavadgeeta/12-future-rehearsal-theater.webp 1402w" sizes="(max-width: 760px) 46vw, (min-width: 1400px) 620px, 42vw" width="1402" height="1122" alt="A tiny audience watches a stage where a worried figure rehearses worst-case futures under a storm cloud." loading="lazy" decoding="async">
+    <picture>
+      <source media="(max-width: 760px), (hover: none) and (pointer: coarse)" srcset="img/ebhagavadgeeta/12-future-rehearsal-theater-600.webp">
+      <img src="img/ebhagavadgeeta/12-future-rehearsal-theater-600.webp" srcset="img/ebhagavadgeeta/12-future-rehearsal-theater-600.webp 600w, img/ebhagavadgeeta/12-future-rehearsal-theater.webp 1402w" sizes="(max-width: 760px) 46vw, (min-width: 1400px) 620px, 42vw" width="1402" height="1122" alt="A tiny audience watches a stage where a worried figure rehearses worst-case futures under a storm cloud." loading="lazy" decoding="async">
+    </picture>
   </button>
   <figcaption><span class="n">12</span> Future rehearsal theater</figcaption>
 </figure>
@@ -174,13 +211,19 @@
 <div class="row">
 <figure class="piece wide" style="--r:1.2496">
   <button class="open" type="button" id="p-ebg-13" data-id="p-ebg-13" data-section="ebg" data-order="13" data-num="13" data-title="Inner Peace Pvt. Ltd." data-alt="A miniature office of clay workers buried in paperwork and alerts, a calm Krishna figure sitting by a window to a green valley." data-full="img/ebhagavadgeeta/13-inner-peace-pvt-ltd.webp" data-thumb="img/ebhagavadgeeta/13-inner-peace-pvt-ltd-600.webp" data-w="1402" data-h="1122" aria-label="Open “Inner Peace Pvt. Ltd.” larger">
-    <img src="img/ebhagavadgeeta/13-inner-peace-pvt-ltd-600.webp" srcset="img/ebhagavadgeeta/13-inner-peace-pvt-ltd-600.webp 600w, img/ebhagavadgeeta/13-inner-peace-pvt-ltd.webp 1402w" sizes="(max-width: 760px) 46vw, (min-width: 1400px) 620px, 42vw" width="1402" height="1122" alt="A miniature office of clay workers buried in paperwork and alerts, a calm Krishna figure sitting by a window to a green valley." loading="lazy" decoding="async">
+    <picture>
+      <source media="(max-width: 760px), (hover: none) and (pointer: coarse)" srcset="img/ebhagavadgeeta/13-inner-peace-pvt-ltd-600.webp">
+      <img src="img/ebhagavadgeeta/13-inner-peace-pvt-ltd-600.webp" srcset="img/ebhagavadgeeta/13-inner-peace-pvt-ltd-600.webp 600w, img/ebhagavadgeeta/13-inner-peace-pvt-ltd.webp 1402w" sizes="(max-width: 760px) 46vw, (min-width: 1400px) 620px, 42vw" width="1402" height="1122" alt="A miniature office of clay workers buried in paperwork and alerts, a calm Krishna figure sitting by a window to a green valley." loading="lazy" decoding="async">
+    </picture>
   </button>
   <figcaption><span class="n">13</span> Inner Peace Pvt. Ltd.</figcaption>
 </figure>
 <figure class="piece wide" style="--r:1.2496">
   <button class="open" type="button" id="p-ebg-14" data-id="p-ebg-14" data-section="ebg" data-order="14" data-num="14" data-title="The overthinking weather system" data-alt="A storm trapped inside a glass dome on a desk, gauges and dials around it measuring worry." data-full="img/ebhagavadgeeta/14-the-overthinking-weather-system.webp" data-thumb="img/ebhagavadgeeta/14-the-overthinking-weather-system-600.webp" data-w="1402" data-h="1122" aria-label="Open “The overthinking weather system” larger">
-    <img src="img/ebhagavadgeeta/14-the-overthinking-weather-system-600.webp" srcset="img/ebhagavadgeeta/14-the-overthinking-weather-system-600.webp 600w, img/ebhagavadgeeta/14-the-overthinking-weather-system.webp 1402w" sizes="(max-width: 760px) 46vw, (min-width: 1400px) 620px, 42vw" width="1402" height="1122" alt="A storm trapped inside a glass dome on a desk, gauges and dials around it measuring worry." loading="lazy" decoding="async">
+    <picture>
+      <source media="(max-width: 760px), (hover: none) and (pointer: coarse)" srcset="img/ebhagavadgeeta/14-the-overthinking-weather-system-600.webp">
+      <img src="img/ebhagavadgeeta/14-the-overthinking-weather-system-600.webp" srcset="img/ebhagavadgeeta/14-the-overthinking-weather-system-600.webp 600w, img/ebhagavadgeeta/14-the-overthinking-weather-system.webp 1402w" sizes="(max-width: 760px) 46vw, (min-width: 1400px) 620px, 42vw" width="1402" height="1122" alt="A storm trapped inside a glass dome on a desk, gauges and dials around it measuring worry." loading="lazy" decoding="async">
+    </picture>
   </button>
   <figcaption><span class="n">14</span> The overthinking weather system</figcaption>
 </figure>
@@ -188,13 +231,19 @@
 <div class="row">
 <figure class="piece" style="--r:0.6671">
   <button class="open" type="button" id="p-ebg-15" data-id="p-ebg-15" data-section="ebg" data-order="15" data-num="15" data-title="This should not exist" data-alt="A museum display case holding an ancient scroll beside a glowing screen of code." data-full="img/ebhagavadgeeta/15-this-should-not-exist.webp" data-thumb="img/ebhagavadgeeta/15-this-should-not-exist-600.webp" data-w="1024" data-h="1535" aria-label="Open “This should not exist” larger">
-    <img src="img/ebhagavadgeeta/15-this-should-not-exist-600.webp" srcset="img/ebhagavadgeeta/15-this-should-not-exist-600.webp 400w, img/ebhagavadgeeta/15-this-should-not-exist.webp 1024w" sizes="(max-width: 760px) 46vw, (min-width: 1400px) 620px, 42vw" width="1024" height="1535" alt="A museum display case holding an ancient scroll beside a glowing screen of code." loading="lazy" decoding="async">
+    <picture>
+      <source media="(max-width: 760px), (hover: none) and (pointer: coarse)" srcset="img/ebhagavadgeeta/15-this-should-not-exist-600.webp">
+      <img src="img/ebhagavadgeeta/15-this-should-not-exist-600.webp" srcset="img/ebhagavadgeeta/15-this-should-not-exist-600.webp 400w, img/ebhagavadgeeta/15-this-should-not-exist.webp 1024w" sizes="(max-width: 760px) 46vw, (min-width: 1400px) 620px, 42vw" width="1024" height="1535" alt="A museum display case holding an ancient scroll beside a glowing screen of code." loading="lazy" decoding="async">
+    </picture>
   </button>
   <figcaption><span class="n">15</span> This should not exist</figcaption>
 </figure>
 <figure class="piece" style="--r:0.8003">
   <button class="open" type="button" id="p-ebg-16" data-id="p-ebg-16" data-section="ebg" data-order="16" data-num="16" data-title="Not just a series, a return" data-alt="A candlelit archive of scrolls and shelves opening onto a bright doorway. Text: GITA.EXE, coming soon." data-full="img/ebhagavadgeeta/16-not-just-a-series.webp" data-thumb="img/ebhagavadgeeta/16-not-just-a-series-600.webp" data-w="1122" data-h="1402" aria-label="Open “Not just a series, a return” larger">
-    <img src="img/ebhagavadgeeta/16-not-just-a-series-600.webp" srcset="img/ebhagavadgeeta/16-not-just-a-series-600.webp 480w, img/ebhagavadgeeta/16-not-just-a-series.webp 1122w" sizes="(max-width: 760px) 46vw, (min-width: 1400px) 620px, 42vw" width="1122" height="1402" alt="A candlelit archive of scrolls and shelves opening onto a bright doorway. Text: GITA.EXE, coming soon." loading="lazy" decoding="async">
+    <picture>
+      <source media="(max-width: 760px), (hover: none) and (pointer: coarse)" srcset="img/ebhagavadgeeta/16-not-just-a-series-600.webp">
+      <img src="img/ebhagavadgeeta/16-not-just-a-series-600.webp" srcset="img/ebhagavadgeeta/16-not-just-a-series-600.webp 480w, img/ebhagavadgeeta/16-not-just-a-series.webp 1122w" sizes="(max-width: 760px) 46vw, (min-width: 1400px) 620px, 42vw" width="1122" height="1402" alt="A candlelit archive of scrolls and shelves opening onto a bright doorway. Text: GITA.EXE, coming soon." loading="lazy" decoding="async">
+    </picture>
   </button>
   <figcaption><span class="n">16</span> Not just a series, a return</figcaption>
 </figure>
@@ -202,13 +251,19 @@
 <div class="row">
 <figure class="piece wide" style="--r:1.5000">
   <button class="open" type="button" id="p-ebg-17" data-id="p-ebg-17" data-section="ebg" data-order="17" data-num="17" data-title="What is GITA.EXE?" data-alt="A lone figure meditates at the centre of a vast swirling scene of demons, gods and storms." data-full="img/ebhagavadgeeta/17-what-is-gita-exe.webp" data-thumb="img/ebhagavadgeeta/17-what-is-gita-exe-600.webp" data-w="1536" data-h="1024" aria-label="Open “What is GITA.EXE?” larger">
-    <img src="img/ebhagavadgeeta/17-what-is-gita-exe-600.webp" srcset="img/ebhagavadgeeta/17-what-is-gita-exe-600.webp 600w, img/ebhagavadgeeta/17-what-is-gita-exe.webp 1536w" sizes="(max-width: 760px) 46vw, (min-width: 1400px) 620px, 42vw" width="1536" height="1024" alt="A lone figure meditates at the centre of a vast swirling scene of demons, gods and storms." loading="lazy" decoding="async">
+    <picture>
+      <source media="(max-width: 760px), (hover: none) and (pointer: coarse)" srcset="img/ebhagavadgeeta/17-what-is-gita-exe-600.webp">
+      <img src="img/ebhagavadgeeta/17-what-is-gita-exe-600.webp" srcset="img/ebhagavadgeeta/17-what-is-gita-exe-600.webp 600w, img/ebhagavadgeeta/17-what-is-gita-exe.webp 1536w" sizes="(max-width: 760px) 46vw, (min-width: 1400px) 620px, 42vw" width="1536" height="1024" alt="A lone figure meditates at the centre of a vast swirling scene of demons, gods and storms." loading="lazy" decoding="async">
+    </picture>
   </button>
   <figcaption><span class="n">17</span> What is GITA.EXE?</figcaption>
 </figure>
 <figure class="piece" style="--r:0.8003">
   <button class="open" type="button" id="p-ebg-18" data-id="p-ebg-18" data-section="ebg" data-order="18" data-num="18" data-title="700 days, 700 revelations" data-alt="A glowing cloth-covered map on an old desk, scrolls and an hourglass around it. Text: GITA.EXE, coming soon." data-full="img/ebhagavadgeeta/18-700-days-700-revelations.webp" data-thumb="img/ebhagavadgeeta/18-700-days-700-revelations-600.webp" data-w="1122" data-h="1402" aria-label="Open “700 days, 700 revelations” larger">
-    <img src="img/ebhagavadgeeta/18-700-days-700-revelations-600.webp" srcset="img/ebhagavadgeeta/18-700-days-700-revelations-600.webp 480w, img/ebhagavadgeeta/18-700-days-700-revelations.webp 1122w" sizes="(max-width: 760px) 46vw, (min-width: 1400px) 620px, 42vw" width="1122" height="1402" alt="A glowing cloth-covered map on an old desk, scrolls and an hourglass around it. Text: GITA.EXE, coming soon." loading="lazy" decoding="async">
+    <picture>
+      <source media="(max-width: 760px), (hover: none) and (pointer: coarse)" srcset="img/ebhagavadgeeta/18-700-days-700-revelations-600.webp">
+      <img src="img/ebhagavadgeeta/18-700-days-700-revelations-600.webp" srcset="img/ebhagavadgeeta/18-700-days-700-revelations-600.webp 480w, img/ebhagavadgeeta/18-700-days-700-revelations.webp 1122w" sizes="(max-width: 760px) 46vw, (min-width: 1400px) 620px, 42vw" width="1122" height="1402" alt="A glowing cloth-covered map on an old desk, scrolls and an hourglass around it. Text: GITA.EXE, coming soon." loading="lazy" decoding="async">
+    </picture>
   </button>
   <figcaption><span class="n">18</span> 700 days, 700 revelations</figcaption>
 </figure>
@@ -228,13 +283,19 @@
 <div class="row">
 <figure class="piece" style="--r:0.7500">
   <button class="open" type="button" id="p-bh-01" data-id="p-bh-01" data-section="bh" data-order="1" data-num="01" data-title="भ" data-alt="A bold black letter भ on cream, its inner curve becoming a lit doorway with one small figure walking toward the light. Word below: Bhāratam." data-full="img/bharatamverse/01-bha.webp" data-thumb="img/bharatamverse/01-bha-600.webp" data-w="1086" data-h="1448" aria-label="Open “भ” larger">
-    <img src="img/bharatamverse/01-bha-600.webp" srcset="img/bharatamverse/01-bha-600.webp 450w, img/bharatamverse/01-bha.webp 1086w" sizes="(max-width: 760px) 46vw, (min-width: 1400px) 620px, 42vw" width="1086" height="1448" alt="A bold black letter भ on cream, its inner curve becoming a lit doorway with one small figure walking toward the light. Word below: Bhāratam." loading="lazy" decoding="async">
+    <picture>
+      <source media="(max-width: 760px), (hover: none) and (pointer: coarse)" srcset="img/bharatamverse/01-bha-600.webp">
+      <img src="img/bharatamverse/01-bha-600.webp" srcset="img/bharatamverse/01-bha-600.webp 450w, img/bharatamverse/01-bha.webp 1086w" sizes="(max-width: 760px) 46vw, (min-width: 1400px) 620px, 42vw" width="1086" height="1448" alt="A bold black letter भ on cream, its inner curve becoming a lit doorway with one small figure walking toward the light. Word below: Bhāratam." loading="lazy" decoding="async">
+    </picture>
   </button>
   <figcaption><span class="n">01</span> भ</figcaption>
 </figure>
 <figure class="piece" style="--r:0.7500">
   <button class="open" type="button" id="p-bh-02" data-id="p-bh-02" data-section="bh" data-order="2" data-num="02" data-title="One Earth, many stories" data-alt="A smiling clay Earth hugs itself in space while a small figure in a red hoodie sits watching. Signposts read people, cultures, languages, borders, still home." data-full="img/bharatamverse/02-one-earth-many-stories.webp" data-thumb="img/bharatamverse/02-one-earth-many-stories-600.webp" data-w="1086" data-h="1448" aria-label="Open “One Earth, many stories” larger">
-    <img src="img/bharatamverse/02-one-earth-many-stories-600.webp" srcset="img/bharatamverse/02-one-earth-many-stories-600.webp 450w, img/bharatamverse/02-one-earth-many-stories.webp 1086w" sizes="(max-width: 760px) 46vw, (min-width: 1400px) 620px, 42vw" width="1086" height="1448" alt="A smiling clay Earth hugs itself in space while a small figure in a red hoodie sits watching. Signposts read people, cultures, languages, borders, still home." loading="lazy" decoding="async">
+    <picture>
+      <source media="(max-width: 760px), (hover: none) and (pointer: coarse)" srcset="img/bharatamverse/02-one-earth-many-stories-600.webp">
+      <img src="img/bharatamverse/02-one-earth-many-stories-600.webp" srcset="img/bharatamverse/02-one-earth-many-stories-600.webp 450w, img/bharatamverse/02-one-earth-many-stories.webp 1086w" sizes="(max-width: 760px) 46vw, (min-width: 1400px) 620px, 42vw" width="1086" height="1448" alt="A smiling clay Earth hugs itself in space while a small figure in a red hoodie sits watching. Signposts read people, cultures, languages, borders, still home." loading="lazy" decoding="async">
+    </picture>
   </button>
   <figcaption><span class="n">02</span> One Earth, many stories</figcaption>
 </figure>
@@ -242,13 +303,19 @@
 <div class="row">
 <figure class="piece" style="--r:0.8000">
   <button class="open" type="button" id="p-bh-03" data-id="p-bh-03" data-section="bh" data-order="3" data-num="03" data-title="One home" data-alt="Workers on ladders fit coloured jigsaw pieces onto a globe. Headline: One home. Same planet. We rise together." data-full="img/bharatamverse/03-one-home.webp" data-thumb="img/bharatamverse/03-one-home-600.webp" data-w="1080" data-h="1350" aria-label="Open “One home” larger">
-    <img src="img/bharatamverse/03-one-home-600.webp" srcset="img/bharatamverse/03-one-home-600.webp 480w, img/bharatamverse/03-one-home.webp 1080w" sizes="(max-width: 760px) 46vw, (min-width: 1400px) 620px, 42vw" width="1080" height="1350" alt="Workers on ladders fit coloured jigsaw pieces onto a globe. Headline: One home. Same planet. We rise together." loading="lazy" decoding="async">
+    <picture>
+      <source media="(max-width: 760px), (hover: none) and (pointer: coarse)" srcset="img/bharatamverse/03-one-home-600.webp">
+      <img src="img/bharatamverse/03-one-home-600.webp" srcset="img/bharatamverse/03-one-home-600.webp 480w, img/bharatamverse/03-one-home.webp 1080w" sizes="(max-width: 760px) 46vw, (min-width: 1400px) 620px, 42vw" width="1080" height="1350" alt="Workers on ladders fit coloured jigsaw pieces onto a globe. Headline: One home. Same planet. We rise together." loading="lazy" decoding="async">
+    </picture>
   </button>
   <figcaption><span class="n">03</span> One home</figcaption>
 </figure>
 <figure class="piece" style="--r:0.7500">
   <button class="open" type="button" id="p-bh-04" data-id="p-bh-04" data-section="bh" data-order="4" data-num="04" data-title="No hero, no villain" data-alt="A Renaissance-style fresco: one figure holds a satellite dish, others hold coins and towers, while a child sits between them looking out at a village." data-full="img/bharatamverse/04-no-hero-no-villain.webp" data-thumb="img/bharatamverse/04-no-hero-no-villain-600.webp" data-w="1086" data-h="1448" aria-label="Open “No hero, no villain” larger">
-    <img src="img/bharatamverse/04-no-hero-no-villain-600.webp" srcset="img/bharatamverse/04-no-hero-no-villain-600.webp 450w, img/bharatamverse/04-no-hero-no-villain.webp 1086w" sizes="(max-width: 760px) 46vw, (min-width: 1400px) 620px, 42vw" width="1086" height="1448" alt="A Renaissance-style fresco: one figure holds a satellite dish, others hold coins and towers, while a child sits between them looking out at a village." loading="lazy" decoding="async">
+    <picture>
+      <source media="(max-width: 760px), (hover: none) and (pointer: coarse)" srcset="img/bharatamverse/04-no-hero-no-villain-600.webp">
+      <img src="img/bharatamverse/04-no-hero-no-villain-600.webp" srcset="img/bharatamverse/04-no-hero-no-villain-600.webp 450w, img/bharatamverse/04-no-hero-no-villain.webp 1086w" sizes="(max-width: 760px) 46vw, (min-width: 1400px) 620px, 42vw" width="1086" height="1448" alt="A Renaissance-style fresco: one figure holds a satellite dish, others hold coins and towers, while a child sits between them looking out at a village." loading="lazy" decoding="async">
+    </picture>
   </button>
   <figcaption><span class="n">04</span> No hero, no villain</figcaption>
 </figure>
@@ -256,13 +323,19 @@
 <div class="row">
 <figure class="piece" style="--r:1.0000">
   <button class="open" type="button" id="p-bh-05" data-id="p-bh-05" data-section="bh" data-order="5" data-num="05" data-title="bhāratam.verse" data-alt="A red sun behind a lone tree on a floating island, above the word भारतम् in black brush lettering." data-full="img/bharatamverse/05-bharatam-verse.webp" data-thumb="img/bharatamverse/05-bharatam-verse-600.webp" data-w="1254" data-h="1254" aria-label="Open “bhāratam.verse” larger">
-    <img src="img/bharatamverse/05-bharatam-verse-600.webp" srcset="img/bharatamverse/05-bharatam-verse-600.webp 600w, img/bharatamverse/05-bharatam-verse.webp 1254w" sizes="(max-width: 760px) 46vw, (min-width: 1400px) 620px, 42vw" width="1254" height="1254" alt="A red sun behind a lone tree on a floating island, above the word भारतम् in black brush lettering." loading="lazy" decoding="async">
+    <picture>
+      <source media="(max-width: 760px), (hover: none) and (pointer: coarse)" srcset="img/bharatamverse/05-bharatam-verse-600.webp">
+      <img src="img/bharatamverse/05-bharatam-verse-600.webp" srcset="img/bharatamverse/05-bharatam-verse-600.webp 600w, img/bharatamverse/05-bharatam-verse.webp 1254w" sizes="(max-width: 760px) 46vw, (min-width: 1400px) 620px, 42vw" width="1254" height="1254" alt="A red sun behind a lone tree on a floating island, above the word भारतम् in black brush lettering." loading="lazy" decoding="async">
+    </picture>
   </button>
   <figcaption><span class="n">05</span> bhāratam.verse</figcaption>
 </figure>
 <figure class="piece" style="--r:0.7500">
   <button class="open" type="button" id="p-bh-06" data-id="p-bh-06" data-section="bh" data-order="6" data-num="06" data-title="A hopeful reunion" data-alt="Two old men reach out to each other from the windows of two trains on a station platform, a small dog watching between the tracks." data-full="img/bharatamverse/06-a-hopeful-reunion.webp" data-thumb="img/bharatamverse/06-a-hopeful-reunion-600.webp" data-w="1086" data-h="1448" aria-label="Open “A hopeful reunion” larger">
-    <img src="img/bharatamverse/06-a-hopeful-reunion-600.webp" srcset="img/bharatamverse/06-a-hopeful-reunion-600.webp 450w, img/bharatamverse/06-a-hopeful-reunion.webp 1086w" sizes="(max-width: 760px) 46vw, (min-width: 1400px) 620px, 42vw" width="1086" height="1448" alt="Two old men reach out to each other from the windows of two trains on a station platform, a small dog watching between the tracks." loading="lazy" decoding="async">
+    <picture>
+      <source media="(max-width: 760px), (hover: none) and (pointer: coarse)" srcset="img/bharatamverse/06-a-hopeful-reunion-600.webp">
+      <img src="img/bharatamverse/06-a-hopeful-reunion-600.webp" srcset="img/bharatamverse/06-a-hopeful-reunion-600.webp 450w, img/bharatamverse/06-a-hopeful-reunion.webp 1086w" sizes="(max-width: 760px) 46vw, (min-width: 1400px) 620px, 42vw" width="1086" height="1448" alt="Two old men reach out to each other from the windows of two trains on a station platform, a small dog watching between the tracks." loading="lazy" decoding="async">
+    </picture>
   </button>
   <figcaption><span class="n">06</span> A hopeful reunion</figcaption>
 </figure>
@@ -270,13 +343,19 @@
 <div class="row">
 <figure class="piece" style="--r:0.7509">
   <button class="open" type="button" id="p-bh-07" data-id="p-bh-07" data-section="bh" data-order="7" data-num="07" data-title="The world was redrawn" data-alt="An infographic poster: two world maps on stacks of books show 54 countries becoming 86. Line at the foot: borders change, people create." data-full="img/bharatamverse/07-the-world-was-redrawn.webp" data-thumb="img/bharatamverse/07-the-world-was-redrawn-600.webp" data-w="627" data-h="835" aria-label="Open “The world was redrawn” larger">
-    <img src="img/bharatamverse/07-the-world-was-redrawn-600.webp" srcset="img/bharatamverse/07-the-world-was-redrawn-600.webp 451w, img/bharatamverse/07-the-world-was-redrawn.webp 627w" sizes="(max-width: 760px) 46vw, (min-width: 1400px) 620px, 42vw" width="627" height="835" alt="An infographic poster: two world maps on stacks of books show 54 countries becoming 86. Line at the foot: borders change, people create." loading="lazy" decoding="async">
+    <picture>
+      <source media="(max-width: 760px), (hover: none) and (pointer: coarse)" srcset="img/bharatamverse/07-the-world-was-redrawn-600.webp">
+      <img src="img/bharatamverse/07-the-world-was-redrawn-600.webp" srcset="img/bharatamverse/07-the-world-was-redrawn-600.webp 451w, img/bharatamverse/07-the-world-was-redrawn.webp 627w" sizes="(max-width: 760px) 46vw, (min-width: 1400px) 620px, 42vw" width="627" height="835" alt="An infographic poster: two world maps on stacks of books show 54 countries becoming 86. Line at the foot: borders change, people create." loading="lazy" decoding="async">
+    </picture>
   </button>
   <figcaption><span class="n">07</span> The world was redrawn</figcaption>
 </figure>
 <figure class="piece" style="--r:0.7500">
   <button class="open" type="button" id="p-bh-08" data-id="p-bh-08" data-section="bh" data-order="8" data-num="08" data-title="Democracy under construction" data-alt="Workers on wooden scaffolding build the giant word DEMOCRACY, a child watching from below." data-full="img/bharatamverse/08-democracy-under-construction.webp" data-thumb="img/bharatamverse/08-democracy-under-construction-600.webp" data-w="1086" data-h="1448" aria-label="Open “Democracy under construction” larger">
-    <img src="img/bharatamverse/08-democracy-under-construction-600.webp" srcset="img/bharatamverse/08-democracy-under-construction-600.webp 450w, img/bharatamverse/08-democracy-under-construction.webp 1086w" sizes="(max-width: 760px) 46vw, (min-width: 1400px) 620px, 42vw" width="1086" height="1448" alt="Workers on wooden scaffolding build the giant word DEMOCRACY, a child watching from below." loading="lazy" decoding="async">
+    <picture>
+      <source media="(max-width: 760px), (hover: none) and (pointer: coarse)" srcset="img/bharatamverse/08-democracy-under-construction-600.webp">
+      <img src="img/bharatamverse/08-democracy-under-construction-600.webp" srcset="img/bharatamverse/08-democracy-under-construction-600.webp 450w, img/bharatamverse/08-democracy-under-construction.webp 1086w" sizes="(max-width: 760px) 46vw, (min-width: 1400px) 620px, 42vw" width="1086" height="1448" alt="Workers on wooden scaffolding build the giant word DEMOCRACY, a child watching from below." loading="lazy" decoding="async">
+    </picture>
   </button>
   <figcaption><span class="n">08</span> Democracy under construction</figcaption>
 </figure>
@@ -284,13 +363,19 @@
 <div class="row">
 <figure class="piece" style="--r:0.8003">
   <button class="open" type="button" id="p-bh-09" data-id="p-bh-09" data-section="bh" data-order="9" data-num="09" data-title="The file race" data-alt="A comic-style scene of a tiny official sprinting with a file through a maze of government paperwork. Caption: average time to move a file, three generations." data-full="img/bharatamverse/09-the-file-race.webp" data-thumb="img/bharatamverse/09-the-file-race-600.webp" data-w="1122" data-h="1402" aria-label="Open “The file race” larger">
-    <img src="img/bharatamverse/09-the-file-race-600.webp" srcset="img/bharatamverse/09-the-file-race-600.webp 480w, img/bharatamverse/09-the-file-race.webp 1122w" sizes="(max-width: 760px) 46vw, (min-width: 1400px) 620px, 42vw" width="1122" height="1402" alt="A comic-style scene of a tiny official sprinting with a file through a maze of government paperwork. Caption: average time to move a file, three generations." loading="lazy" decoding="async">
+    <picture>
+      <source media="(max-width: 760px), (hover: none) and (pointer: coarse)" srcset="img/bharatamverse/09-the-file-race-600.webp">
+      <img src="img/bharatamverse/09-the-file-race-600.webp" srcset="img/bharatamverse/09-the-file-race-600.webp 480w, img/bharatamverse/09-the-file-race.webp 1122w" sizes="(max-width: 760px) 46vw, (min-width: 1400px) 620px, 42vw" width="1122" height="1402" alt="A comic-style scene of a tiny official sprinting with a file through a maze of government paperwork. Caption: average time to move a file, three generations." loading="lazy" decoding="async">
+    </picture>
   </button>
   <figcaption><span class="n">09</span> The file race</figcaption>
 </figure>
 <figure class="piece" style="--r:0.7500">
   <button class="open" type="button" id="p-bh-10" data-id="p-bh-10" data-section="bh" data-order="10" data-num="10" data-title="The eye that votes" data-alt="A folk-art style woman with one large eye, a smaller woman casting a ballot below her among a crowd." data-full="img/bharatamverse/10-the-eye-that-votes.webp" data-thumb="img/bharatamverse/10-the-eye-that-votes-600.webp" data-w="1086" data-h="1448" aria-label="Open “The eye that votes” larger">
-    <img src="img/bharatamverse/10-the-eye-that-votes-600.webp" srcset="img/bharatamverse/10-the-eye-that-votes-600.webp 450w, img/bharatamverse/10-the-eye-that-votes.webp 1086w" sizes="(max-width: 760px) 46vw, (min-width: 1400px) 620px, 42vw" width="1086" height="1448" alt="A folk-art style woman with one large eye, a smaller woman casting a ballot below her among a crowd." loading="lazy" decoding="async">
+    <picture>
+      <source media="(max-width: 760px), (hover: none) and (pointer: coarse)" srcset="img/bharatamverse/10-the-eye-that-votes-600.webp">
+      <img src="img/bharatamverse/10-the-eye-that-votes-600.webp" srcset="img/bharatamverse/10-the-eye-that-votes-600.webp 450w, img/bharatamverse/10-the-eye-that-votes.webp 1086w" sizes="(max-width: 760px) 46vw, (min-width: 1400px) 620px, 42vw" width="1086" height="1448" alt="A folk-art style woman with one large eye, a smaller woman casting a ballot below her among a crowd." loading="lazy" decoding="async">
+    </picture>
   </button>
   <figcaption><span class="n">10</span> The eye that votes</figcaption>
 </figure>
@@ -298,13 +383,19 @@
 <div class="row">
 <figure class="piece" style="--r:0.7500">
   <button class="open" type="button" id="p-bh-11" data-id="p-bh-11" data-section="bh" data-order="11" data-num="11" data-title="The red city" data-alt="A lone figure in white stands before a towering red city of arches and stairways." data-full="img/bharatamverse/11-the-red-city.webp" data-thumb="img/bharatamverse/11-the-red-city-600.webp" data-w="1086" data-h="1448" aria-label="Open “The red city” larger">
-    <img src="img/bharatamverse/11-the-red-city-600.webp" srcset="img/bharatamverse/11-the-red-city-600.webp 450w, img/bharatamverse/11-the-red-city.webp 1086w" sizes="(max-width: 760px) 46vw, (min-width: 1400px) 620px, 42vw" width="1086" height="1448" alt="A lone figure in white stands before a towering red city of arches and stairways." loading="lazy" decoding="async">
+    <picture>
+      <source media="(max-width: 760px), (hover: none) and (pointer: coarse)" srcset="img/bharatamverse/11-the-red-city-600.webp">
+      <img src="img/bharatamverse/11-the-red-city-600.webp" srcset="img/bharatamverse/11-the-red-city-600.webp 450w, img/bharatamverse/11-the-red-city.webp 1086w" sizes="(max-width: 760px) 46vw, (min-width: 1400px) 620px, 42vw" width="1086" height="1448" alt="A lone figure in white stands before a towering red city of arches and stairways." loading="lazy" decoding="async">
+    </picture>
   </button>
   <figcaption><span class="n">11</span> The red city</figcaption>
 </figure>
 <figure class="piece" style="--r:0.8003">
   <button class="open" type="button" id="p-bh-12" data-id="p-bh-12" data-section="bh" data-order="12" data-num="12" data-title="No child offline" data-alt="A child on a rock holds up a glowing globe to a satellite in a starry sky. Headline: No child offline." data-full="img/bharatamverse/12-no-child-offline.webp" data-thumb="img/bharatamverse/12-no-child-offline-600.webp" data-w="1122" data-h="1402" aria-label="Open “No child offline” larger">
-    <img src="img/bharatamverse/12-no-child-offline-600.webp" srcset="img/bharatamverse/12-no-child-offline-600.webp 480w, img/bharatamverse/12-no-child-offline.webp 1122w" sizes="(max-width: 760px) 46vw, (min-width: 1400px) 620px, 42vw" width="1122" height="1402" alt="A child on a rock holds up a glowing globe to a satellite in a starry sky. Headline: No child offline." loading="lazy" decoding="async">
+    <picture>
+      <source media="(max-width: 760px), (hover: none) and (pointer: coarse)" srcset="img/bharatamverse/12-no-child-offline-600.webp">
+      <img src="img/bharatamverse/12-no-child-offline-600.webp" srcset="img/bharatamverse/12-no-child-offline-600.webp 480w, img/bharatamverse/12-no-child-offline.webp 1122w" sizes="(max-width: 760px) 46vw, (min-width: 1400px) 620px, 42vw" width="1122" height="1402" alt="A child on a rock holds up a glowing globe to a satellite in a starry sky. Headline: No child offline." loading="lazy" decoding="async">
+    </picture>
   </button>
   <figcaption><span class="n">12</span> No child offline</figcaption>
 </figure>
@@ -312,13 +403,19 @@
 <div class="row">
 <figure class="piece" style="--r:0.8003">
   <button class="open" type="button" id="p-bh-13" data-id="p-bh-13" data-section="bh" data-order="13" data-num="13" data-title="Connect the dots" data-alt="Two clay figures on opposite cliffs build a stone wifi symbol across the gap. Headline: Connect the dots." data-full="img/bharatamverse/13-connect-the-dots.webp" data-thumb="img/bharatamverse/13-connect-the-dots-600.webp" data-w="1122" data-h="1402" aria-label="Open “Connect the dots” larger">
-    <img src="img/bharatamverse/13-connect-the-dots-600.webp" srcset="img/bharatamverse/13-connect-the-dots-600.webp 480w, img/bharatamverse/13-connect-the-dots.webp 1122w" sizes="(max-width: 760px) 46vw, (min-width: 1400px) 620px, 42vw" width="1122" height="1402" alt="Two clay figures on opposite cliffs build a stone wifi symbol across the gap. Headline: Connect the dots." loading="lazy" decoding="async">
+    <picture>
+      <source media="(max-width: 760px), (hover: none) and (pointer: coarse)" srcset="img/bharatamverse/13-connect-the-dots-600.webp">
+      <img src="img/bharatamverse/13-connect-the-dots-600.webp" srcset="img/bharatamverse/13-connect-the-dots-600.webp 480w, img/bharatamverse/13-connect-the-dots.webp 1122w" sizes="(max-width: 760px) 46vw, (min-width: 1400px) 620px, 42vw" width="1122" height="1402" alt="Two clay figures on opposite cliffs build a stone wifi symbol across the gap. Headline: Connect the dots." loading="lazy" decoding="async">
+    </picture>
   </button>
   <figcaption><span class="n">13</span> Connect the dots</figcaption>
 </figure>
 <figure class="piece" style="--r:0.8003">
   <button class="open" type="button" id="p-bh-14" data-id="p-bh-14" data-section="bh" data-order="14" data-num="14" data-title="Who’s it for?" data-alt="Clay elders argue around a round stone table while a small child sits beneath it. Headline: Who’s it for?" data-full="img/bharatamverse/14-whos-it-for.webp" data-thumb="img/bharatamverse/14-whos-it-for-600.webp" data-w="1122" data-h="1402" aria-label="Open “Who’s it for?” larger">
-    <img src="img/bharatamverse/14-whos-it-for-600.webp" srcset="img/bharatamverse/14-whos-it-for-600.webp 480w, img/bharatamverse/14-whos-it-for.webp 1122w" sizes="(max-width: 760px) 46vw, (min-width: 1400px) 620px, 42vw" width="1122" height="1402" alt="Clay elders argue around a round stone table while a small child sits beneath it. Headline: Who’s it for?" loading="lazy" decoding="async">
+    <picture>
+      <source media="(max-width: 760px), (hover: none) and (pointer: coarse)" srcset="img/bharatamverse/14-whos-it-for-600.webp">
+      <img src="img/bharatamverse/14-whos-it-for-600.webp" srcset="img/bharatamverse/14-whos-it-for-600.webp 480w, img/bharatamverse/14-whos-it-for.webp 1122w" sizes="(max-width: 760px) 46vw, (min-width: 1400px) 620px, 42vw" width="1122" height="1402" alt="Clay elders argue around a round stone table while a small child sits beneath it. Headline: Who’s it for?" loading="lazy" decoding="async">
+    </picture>
   </button>
   <figcaption><span class="n">14</span> Who’s it for?</figcaption>
 </figure>
@@ -326,13 +423,19 @@
 <div class="row">
 <figure class="piece" style="--r:0.8000">
   <button class="open" type="button" id="p-bh-15" data-id="p-bh-15" data-section="bh" data-order="15" data-num="15" data-title="No scoreboard" data-alt="Two workers pass a puzzle piece between them, no score in sight. Headline: No scoreboard. Love is giving without keeping score." data-full="img/bharatamverse/15-no-scoreboard.webp" data-thumb="img/bharatamverse/15-no-scoreboard-600.webp" data-w="1080" data-h="1350" aria-label="Open “No scoreboard” larger">
-    <img src="img/bharatamverse/15-no-scoreboard-600.webp" srcset="img/bharatamverse/15-no-scoreboard-600.webp 480w, img/bharatamverse/15-no-scoreboard.webp 1080w" sizes="(max-width: 760px) 46vw, (min-width: 1400px) 620px, 42vw" width="1080" height="1350" alt="Two workers pass a puzzle piece between them, no score in sight. Headline: No scoreboard. Love is giving without keeping score." loading="lazy" decoding="async">
+    <picture>
+      <source media="(max-width: 760px), (hover: none) and (pointer: coarse)" srcset="img/bharatamverse/15-no-scoreboard-600.webp">
+      <img src="img/bharatamverse/15-no-scoreboard-600.webp" srcset="img/bharatamverse/15-no-scoreboard-600.webp 480w, img/bharatamverse/15-no-scoreboard.webp 1080w" sizes="(max-width: 760px) 46vw, (min-width: 1400px) 620px, 42vw" width="1080" height="1350" alt="Two workers pass a puzzle piece between them, no score in sight. Headline: No scoreboard. Love is giving without keeping score." loading="lazy" decoding="async">
+    </picture>
   </button>
   <figcaption><span class="n">15</span> No scoreboard</figcaption>
 </figure>
 <figure class="piece" style="--r:0.8000">
   <button class="open" type="button" id="p-bh-16" data-id="p-bh-16" data-section="bh" data-order="16" data-num="16" data-title="Show up" data-alt="A crew on ladders fits a giant puzzle piece into place together. Headline: Show up. Community is people showing up for each other." data-full="img/bharatamverse/16-show-up.webp" data-thumb="img/bharatamverse/16-show-up-600.webp" data-w="1080" data-h="1350" aria-label="Open “Show up” larger">
-    <img src="img/bharatamverse/16-show-up-600.webp" srcset="img/bharatamverse/16-show-up-600.webp 480w, img/bharatamverse/16-show-up.webp 1080w" sizes="(max-width: 760px) 46vw, (min-width: 1400px) 620px, 42vw" width="1080" height="1350" alt="A crew on ladders fits a giant puzzle piece into place together. Headline: Show up. Community is people showing up for each other." loading="lazy" decoding="async">
+    <picture>
+      <source media="(max-width: 760px), (hover: none) and (pointer: coarse)" srcset="img/bharatamverse/16-show-up-600.webp">
+      <img src="img/bharatamverse/16-show-up-600.webp" srcset="img/bharatamverse/16-show-up-600.webp 480w, img/bharatamverse/16-show-up.webp 1080w" sizes="(max-width: 760px) 46vw, (min-width: 1400px) 620px, 42vw" width="1080" height="1350" alt="A crew on ladders fits a giant puzzle piece into place together. Headline: Show up. Community is people showing up for each other." loading="lazy" decoding="async">
+    </picture>
   </button>
   <figcaption><span class="n">16</span> Show up</figcaption>
 </figure>
@@ -340,7 +443,10 @@
 <div class="row single">
 <figure class="piece" style="--r:1.0000">
   <button class="open" type="button" id="p-bh-17" data-id="p-bh-17" data-section="bh" data-order="17" data-num="17" data-title="The mountain of stillness" data-alt="Travellers from many lands walk toward a great stepped monastery at sunset. Text: people crossed worlds for silence." data-full="img/bharatamverse/17-the-mountain-of-stillness.webp" data-thumb="img/bharatamverse/17-the-mountain-of-stillness-600.webp" data-w="1254" data-h="1254" aria-label="Open “The mountain of stillness” larger">
-    <img src="img/bharatamverse/17-the-mountain-of-stillness-600.webp" srcset="img/bharatamverse/17-the-mountain-of-stillness-600.webp 600w, img/bharatamverse/17-the-mountain-of-stillness.webp 1254w" sizes="(max-width: 760px) 46vw, (min-width: 1400px) 620px, 42vw" width="1254" height="1254" alt="Travellers from many lands walk toward a great stepped monastery at sunset. Text: people crossed worlds for silence." loading="lazy" decoding="async">
+    <picture>
+      <source media="(max-width: 760px), (hover: none) and (pointer: coarse)" srcset="img/bharatamverse/17-the-mountain-of-stillness-600.webp">
+      <img src="img/bharatamverse/17-the-mountain-of-stillness-600.webp" srcset="img/bharatamverse/17-the-mountain-of-stillness-600.webp 600w, img/bharatamverse/17-the-mountain-of-stillness.webp 1254w" sizes="(max-width: 760px) 46vw, (min-width: 1400px) 620px, 42vw" width="1254" height="1254" alt="Travellers from many lands walk toward a great stepped monastery at sunset. Text: people crossed worlds for silence." loading="lazy" decoding="async">
+    </picture>
   </button>
   <figcaption><span class="n">17</span> The mountain of stillness</figcaption>
 </figure>
@@ -360,13 +466,19 @@
 <div class="row">
 <figure class="piece wide" style="--r:1.5000">
   <button class="open" type="button" id="p-ps-01" data-id="p-ps-01" data-section="ps" data-order="1" data-num="01" data-title="Mantis shrimp POV" data-alt="A coral reef seen through a mantis shrimp’s eyes, saturated in colours a human eye can’t separate." data-full="img/psychsync/01-mantis-shrimp-pov.webp" data-thumb="img/psychsync/01-mantis-shrimp-pov-600.webp" data-w="1536" data-h="1024" aria-label="Open “Mantis shrimp POV” larger">
-    <img src="img/psychsync/01-mantis-shrimp-pov-600.webp" srcset="img/psychsync/01-mantis-shrimp-pov-600.webp 600w, img/psychsync/01-mantis-shrimp-pov.webp 1536w" sizes="(max-width: 760px) 46vw, (min-width: 1400px) 620px, 42vw" width="1536" height="1024" alt="A coral reef seen through a mantis shrimp’s eyes, saturated in colours a human eye can’t separate." loading="lazy" decoding="async">
+    <picture>
+      <source media="(max-width: 760px), (hover: none) and (pointer: coarse)" srcset="img/psychsync/01-mantis-shrimp-pov-600.webp">
+      <img src="img/psychsync/01-mantis-shrimp-pov-600.webp" srcset="img/psychsync/01-mantis-shrimp-pov-600.webp 600w, img/psychsync/01-mantis-shrimp-pov.webp 1536w" sizes="(max-width: 760px) 46vw, (min-width: 1400px) 620px, 42vw" width="1536" height="1024" alt="A coral reef seen through a mantis shrimp’s eyes, saturated in colours a human eye can’t separate." loading="lazy" decoding="async">
+    </picture>
   </button>
   <figcaption><span class="n">01</span> Mantis shrimp POV</figcaption>
 </figure>
 <figure class="piece wide" style="--r:1.5000">
   <button class="open" type="button" id="p-ps-02" data-id="p-ps-02" data-section="ps" data-order="2" data-num="02" data-title="Chameleon POV" data-alt="A chameleon’s split view: the left eye zoomed on a grasshopper, the right eye watching a bird, with a 360° scan overlay." data-full="img/psychsync/02-chameleon-pov.webp" data-thumb="img/psychsync/02-chameleon-pov-600.webp" data-w="1536" data-h="1024" aria-label="Open “Chameleon POV” larger">
-    <img src="img/psychsync/02-chameleon-pov-600.webp" srcset="img/psychsync/02-chameleon-pov-600.webp 600w, img/psychsync/02-chameleon-pov.webp 1536w" sizes="(max-width: 760px) 46vw, (min-width: 1400px) 620px, 42vw" width="1536" height="1024" alt="A chameleon’s split view: the left eye zoomed on a grasshopper, the right eye watching a bird, with a 360° scan overlay." loading="lazy" decoding="async">
+    <picture>
+      <source media="(max-width: 760px), (hover: none) and (pointer: coarse)" srcset="img/psychsync/02-chameleon-pov-600.webp">
+      <img src="img/psychsync/02-chameleon-pov-600.webp" srcset="img/psychsync/02-chameleon-pov-600.webp 600w, img/psychsync/02-chameleon-pov.webp 1536w" sizes="(max-width: 760px) 46vw, (min-width: 1400px) 620px, 42vw" width="1536" height="1024" alt="A chameleon’s split view: the left eye zoomed on a grasshopper, the right eye watching a bird, with a 360° scan overlay." loading="lazy" decoding="async">
+    </picture>
   </button>
   <figcaption><span class="n">02</span> Chameleon POV</figcaption>
 </figure>
@@ -374,13 +486,19 @@
 <div class="row">
 <figure class="piece wide" style="--r:1.2496">
   <button class="open" type="button" id="p-ps-03" data-id="p-ps-03" data-section="ps" data-order="3" data-num="03" data-title="Jumping spider POV" data-alt="Top: a child with a magnifying glass. Bottom: the same ground through a jumping spider’s eyes, full of vibration and motion readouts." data-full="img/psychsync/03-jumping-spider-pov.webp" data-thumb="img/psychsync/03-jumping-spider-pov-600.webp" data-w="1402" data-h="1122" aria-label="Open “Jumping spider POV” larger">
-    <img src="img/psychsync/03-jumping-spider-pov-600.webp" srcset="img/psychsync/03-jumping-spider-pov-600.webp 600w, img/psychsync/03-jumping-spider-pov.webp 1402w" sizes="(max-width: 760px) 46vw, (min-width: 1400px) 620px, 42vw" width="1402" height="1122" alt="Top: a child with a magnifying glass. Bottom: the same ground through a jumping spider’s eyes, full of vibration and motion readouts." loading="lazy" decoding="async">
+    <picture>
+      <source media="(max-width: 760px), (hover: none) and (pointer: coarse)" srcset="img/psychsync/03-jumping-spider-pov-600.webp">
+      <img src="img/psychsync/03-jumping-spider-pov-600.webp" srcset="img/psychsync/03-jumping-spider-pov-600.webp 600w, img/psychsync/03-jumping-spider-pov.webp 1402w" sizes="(max-width: 760px) 46vw, (min-width: 1400px) 620px, 42vw" width="1402" height="1122" alt="Top: a child with a magnifying glass. Bottom: the same ground through a jumping spider’s eyes, full of vibration and motion readouts." loading="lazy" decoding="async">
+    </picture>
   </button>
   <figcaption><span class="n">03</span> Jumping spider POV</figcaption>
 </figure>
 <figure class="piece" style="--r:0.7500">
   <button class="open" type="button" id="p-ps-04" data-id="p-ps-04" data-section="ps" data-order="4" data-num="04" data-title="Layers of the inner universe" data-alt="A profile holding up a mask; behind the face, slices of city, mountains, a room and a galaxy." data-full="img/psychsync/04-layers-of-the-inner-universe.webp" data-thumb="img/psychsync/04-layers-of-the-inner-universe-600.webp" data-w="1086" data-h="1448" aria-label="Open “Layers of the inner universe” larger">
-    <img src="img/psychsync/04-layers-of-the-inner-universe-600.webp" srcset="img/psychsync/04-layers-of-the-inner-universe-600.webp 450w, img/psychsync/04-layers-of-the-inner-universe.webp 1086w" sizes="(max-width: 760px) 46vw, (min-width: 1400px) 620px, 42vw" width="1086" height="1448" alt="A profile holding up a mask; behind the face, slices of city, mountains, a room and a galaxy." loading="lazy" decoding="async">
+    <picture>
+      <source media="(max-width: 760px), (hover: none) and (pointer: coarse)" srcset="img/psychsync/04-layers-of-the-inner-universe-600.webp">
+      <img src="img/psychsync/04-layers-of-the-inner-universe-600.webp" srcset="img/psychsync/04-layers-of-the-inner-universe-600.webp 450w, img/psychsync/04-layers-of-the-inner-universe.webp 1086w" sizes="(max-width: 760px) 46vw, (min-width: 1400px) 620px, 42vw" width="1086" height="1448" alt="A profile holding up a mask; behind the face, slices of city, mountains, a room and a galaxy." loading="lazy" decoding="async">
+    </picture>
   </button>
   <figcaption><span class="n">04</span> Layers of the inner universe</figcaption>
 </figure>
@@ -388,13 +506,19 @@
 <div class="row">
 <figure class="piece wide" style="--r:1.5083">
   <button class="open" type="button" id="p-ps-05" data-id="p-ps-05" data-section="ps" data-order="5" data-num="05" data-title="Pigeon POV" data-alt="A city seen from above in a pigeon’s ultraviolet vision, with panels showing UV patterns on flowers and feathers." data-full="img/psychsync/05-pigeon-pov.webp" data-thumb="img/psychsync/05-pigeon-pov-600.webp" data-w="1540" data-h="1021" aria-label="Open “Pigeon POV” larger">
-    <img src="img/psychsync/05-pigeon-pov-600.webp" srcset="img/psychsync/05-pigeon-pov-600.webp 600w, img/psychsync/05-pigeon-pov.webp 1540w" sizes="(max-width: 760px) 46vw, (min-width: 1400px) 620px, 42vw" width="1540" height="1021" alt="A city seen from above in a pigeon’s ultraviolet vision, with panels showing UV patterns on flowers and feathers." loading="lazy" decoding="async">
+    <picture>
+      <source media="(max-width: 760px), (hover: none) and (pointer: coarse)" srcset="img/psychsync/05-pigeon-pov-600.webp">
+      <img src="img/psychsync/05-pigeon-pov-600.webp" srcset="img/psychsync/05-pigeon-pov-600.webp 600w, img/psychsync/05-pigeon-pov.webp 1540w" sizes="(max-width: 760px) 46vw, (min-width: 1400px) 620px, 42vw" width="1540" height="1021" alt="A city seen from above in a pigeon’s ultraviolet vision, with panels showing UV patterns on flowers and feathers." loading="lazy" decoding="async">
+    </picture>
   </button>
   <figcaption><span class="n">05</span> Pigeon POV</figcaption>
 </figure>
 <figure class="piece wide" style="--r:1.5000">
   <button class="open" type="button" id="p-ps-06" data-id="p-ps-06" data-section="ps" data-order="6" data-num="06" data-title="Goat POV" data-alt="A wide mountain panorama seen through a goat’s horizontal pupils, nearly 340 degrees of view labelled across the scene." data-full="img/psychsync/06-goat-pov.webp" data-thumb="img/psychsync/06-goat-pov-600.webp" data-w="1536" data-h="1024" aria-label="Open “Goat POV” larger">
-    <img src="img/psychsync/06-goat-pov-600.webp" srcset="img/psychsync/06-goat-pov-600.webp 600w, img/psychsync/06-goat-pov.webp 1536w" sizes="(max-width: 760px) 46vw, (min-width: 1400px) 620px, 42vw" width="1536" height="1024" alt="A wide mountain panorama seen through a goat’s horizontal pupils, nearly 340 degrees of view labelled across the scene." loading="lazy" decoding="async">
+    <picture>
+      <source media="(max-width: 760px), (hover: none) and (pointer: coarse)" srcset="img/psychsync/06-goat-pov-600.webp">
+      <img src="img/psychsync/06-goat-pov-600.webp" srcset="img/psychsync/06-goat-pov-600.webp 600w, img/psychsync/06-goat-pov.webp 1536w" sizes="(max-width: 760px) 46vw, (min-width: 1400px) 620px, 42vw" width="1536" height="1024" alt="A wide mountain panorama seen through a goat’s horizontal pupils, nearly 340 degrees of view labelled across the scene." loading="lazy" decoding="async">
+    </picture>
   </button>
   <figcaption><span class="n">06</span> Goat POV</figcaption>
 </figure>
@@ -402,13 +526,19 @@
 <div class="row">
 <figure class="piece wide" style="--r:1.5202">
   <button class="open" type="button" id="p-ps-07" data-id="p-ps-07" data-section="ps" data-order="7" data-num="07" data-title="Scallop POV" data-alt="A scallop on the sea floor ringed by dozens of small eye views, each showing a piece of the scene." data-full="img/psychsync/07-scallop-pov.webp" data-thumb="img/psychsync/07-scallop-pov-600.webp" data-w="1546" data-h="1017" aria-label="Open “Scallop POV” larger">
-    <img src="img/psychsync/07-scallop-pov-600.webp" srcset="img/psychsync/07-scallop-pov-600.webp 600w, img/psychsync/07-scallop-pov.webp 1546w" sizes="(max-width: 760px) 46vw, (min-width: 1400px) 620px, 42vw" width="1546" height="1017" alt="A scallop on the sea floor ringed by dozens of small eye views, each showing a piece of the scene." loading="lazy" decoding="async">
+    <picture>
+      <source media="(max-width: 760px), (hover: none) and (pointer: coarse)" srcset="img/psychsync/07-scallop-pov-600.webp">
+      <img src="img/psychsync/07-scallop-pov-600.webp" srcset="img/psychsync/07-scallop-pov-600.webp 600w, img/psychsync/07-scallop-pov.webp 1546w" sizes="(max-width: 760px) 46vw, (min-width: 1400px) 620px, 42vw" width="1546" height="1017" alt="A scallop on the sea floor ringed by dozens of small eye views, each showing a piece of the scene." loading="lazy" decoding="async">
+    </picture>
   </button>
   <figcaption><span class="n">07</span> Scallop POV</figcaption>
 </figure>
 <figure class="piece wide" style="--r:1.5000">
   <button class="open" type="button" id="p-ps-08" data-id="p-ps-08" data-section="ps" data-order="8" data-num="08" data-title="Pit viper POV" data-alt="A forest at night in infrared, a glowing deer and figure standing out in heat colours." data-full="img/psychsync/08-pit-viper-pov.webp" data-thumb="img/psychsync/08-pit-viper-pov-600.webp" data-w="1536" data-h="1024" aria-label="Open “Pit viper POV” larger">
-    <img src="img/psychsync/08-pit-viper-pov-600.webp" srcset="img/psychsync/08-pit-viper-pov-600.webp 600w, img/psychsync/08-pit-viper-pov.webp 1536w" sizes="(max-width: 760px) 46vw, (min-width: 1400px) 620px, 42vw" width="1536" height="1024" alt="A forest at night in infrared, a glowing deer and figure standing out in heat colours." loading="lazy" decoding="async">
+    <picture>
+      <source media="(max-width: 760px), (hover: none) and (pointer: coarse)" srcset="img/psychsync/08-pit-viper-pov-600.webp">
+      <img src="img/psychsync/08-pit-viper-pov-600.webp" srcset="img/psychsync/08-pit-viper-pov-600.webp 600w, img/psychsync/08-pit-viper-pov.webp 1536w" sizes="(max-width: 760px) 46vw, (min-width: 1400px) 620px, 42vw" width="1536" height="1024" alt="A forest at night in infrared, a glowing deer and figure standing out in heat colours." loading="lazy" decoding="async">
+    </picture>
   </button>
   <figcaption><span class="n">08</span> Pit viper POV</figcaption>
 </figure>
@@ -416,13 +546,19 @@
 <div class="row">
 <figure class="piece wide" style="--r:1.3333">
   <button class="open" type="button" id="p-ps-09" data-id="p-ps-09" data-section="ps" data-order="9" data-num="09" data-title="Crab POV" data-alt="A beach under a band of extra colours a human can’t see, a crab in the foreground." data-full="img/psychsync/09-crab-pov.webp" data-thumb="img/psychsync/09-crab-pov-600.webp" data-w="1448" data-h="1086" aria-label="Open “Crab POV” larger">
-    <img src="img/psychsync/09-crab-pov-600.webp" srcset="img/psychsync/09-crab-pov-600.webp 600w, img/psychsync/09-crab-pov.webp 1448w" sizes="(max-width: 760px) 46vw, (min-width: 1400px) 620px, 42vw" width="1448" height="1086" alt="A beach under a band of extra colours a human can’t see, a crab in the foreground." loading="lazy" decoding="async">
+    <picture>
+      <source media="(max-width: 760px), (hover: none) and (pointer: coarse)" srcset="img/psychsync/09-crab-pov-600.webp">
+      <img src="img/psychsync/09-crab-pov-600.webp" srcset="img/psychsync/09-crab-pov-600.webp 600w, img/psychsync/09-crab-pov.webp 1448w" sizes="(max-width: 760px) 46vw, (min-width: 1400px) 620px, 42vw" width="1448" height="1086" alt="A beach under a band of extra colours a human can’t see, a crab in the foreground." loading="lazy" decoding="async">
+    </picture>
   </button>
   <figcaption><span class="n">09</span> Crab POV</figcaption>
 </figure>
 <figure class="piece wide" style="--r:1.2476">
   <button class="open" type="button" id="p-ps-10" data-id="p-ps-10" data-section="ps" data-order="10" data-num="10" data-title="Human world, dog world" data-alt="A boy and his dog on a sofa, glowing trails of scent and sound showing how differently each of them senses the room." data-full="img/psychsync/10-human-world-dog-world.webp" data-thumb="img/psychsync/10-human-world-dog-world-600.webp" data-w="1401" data-h="1123" aria-label="Open “Human world, dog world” larger">
-    <img src="img/psychsync/10-human-world-dog-world-600.webp" srcset="img/psychsync/10-human-world-dog-world-600.webp 600w, img/psychsync/10-human-world-dog-world.webp 1401w" sizes="(max-width: 760px) 46vw, (min-width: 1400px) 620px, 42vw" width="1401" height="1123" alt="A boy and his dog on a sofa, glowing trails of scent and sound showing how differently each of them senses the room." loading="lazy" decoding="async">
+    <picture>
+      <source media="(max-width: 760px), (hover: none) and (pointer: coarse)" srcset="img/psychsync/10-human-world-dog-world-600.webp">
+      <img src="img/psychsync/10-human-world-dog-world-600.webp" srcset="img/psychsync/10-human-world-dog-world-600.webp 600w, img/psychsync/10-human-world-dog-world.webp 1401w" sizes="(max-width: 760px) 46vw, (min-width: 1400px) 620px, 42vw" width="1401" height="1123" alt="A boy and his dog on a sofa, glowing trails of scent and sound showing how differently each of them senses the room." loading="lazy" decoding="async">
+    </picture>
   </button>
   <figcaption><span class="n">10</span> Human world, dog world</figcaption>
 </figure>
@@ -430,13 +566,19 @@
 <div class="row">
 <figure class="piece" style="--r:0.7500">
   <button class="open" type="button" id="p-ps-11" data-id="p-ps-11" data-section="ps" data-order="11" data-num="11" data-title="Perception beyond what we see" data-alt="A silhouetted head whose two eyes become two lenses, each showing a different version of the same seaside town." data-full="img/psychsync/11-perception-beyond-what-we-see.webp" data-thumb="img/psychsync/11-perception-beyond-what-we-see-600.webp" data-w="1086" data-h="1448" aria-label="Open “Perception beyond what we see” larger">
-    <img src="img/psychsync/11-perception-beyond-what-we-see-600.webp" srcset="img/psychsync/11-perception-beyond-what-we-see-600.webp 450w, img/psychsync/11-perception-beyond-what-we-see.webp 1086w" sizes="(max-width: 760px) 46vw, (min-width: 1400px) 620px, 42vw" width="1086" height="1448" alt="A silhouetted head whose two eyes become two lenses, each showing a different version of the same seaside town." loading="lazy" decoding="async">
+    <picture>
+      <source media="(max-width: 760px), (hover: none) and (pointer: coarse)" srcset="img/psychsync/11-perception-beyond-what-we-see-600.webp">
+      <img src="img/psychsync/11-perception-beyond-what-we-see-600.webp" srcset="img/psychsync/11-perception-beyond-what-we-see-600.webp 450w, img/psychsync/11-perception-beyond-what-we-see.webp 1086w" sizes="(max-width: 760px) 46vw, (min-width: 1400px) 620px, 42vw" width="1086" height="1448" alt="A silhouetted head whose two eyes become two lenses, each showing a different version of the same seaside town." loading="lazy" decoding="async">
+    </picture>
   </button>
   <figcaption><span class="n">11</span> Perception beyond what we see</figcaption>
 </figure>
 <figure class="piece wide" style="--r:1.5000">
   <button class="open" type="button" id="p-ps-12" data-id="p-ps-12" data-section="ps" data-order="12" data-num="12" data-title="Your eyes are a filter" data-alt="A huge human eye beside a row of colour panels, each one a slice of light we can or can’t see. Headline: Your eyes are a filter." data-full="img/psychsync/12-your-eyes-are-a-filter.webp" data-thumb="img/psychsync/12-your-eyes-are-a-filter-600.webp" data-w="1536" data-h="1024" aria-label="Open “Your eyes are a filter” larger">
-    <img src="img/psychsync/12-your-eyes-are-a-filter-600.webp" srcset="img/psychsync/12-your-eyes-are-a-filter-600.webp 600w, img/psychsync/12-your-eyes-are-a-filter.webp 1536w" sizes="(max-width: 760px) 46vw, (min-width: 1400px) 620px, 42vw" width="1536" height="1024" alt="A huge human eye beside a row of colour panels, each one a slice of light we can or can’t see. Headline: Your eyes are a filter." loading="lazy" decoding="async">
+    <picture>
+      <source media="(max-width: 760px), (hover: none) and (pointer: coarse)" srcset="img/psychsync/12-your-eyes-are-a-filter-600.webp">
+      <img src="img/psychsync/12-your-eyes-are-a-filter-600.webp" srcset="img/psychsync/12-your-eyes-are-a-filter-600.webp 600w, img/psychsync/12-your-eyes-are-a-filter.webp 1536w" sizes="(max-width: 760px) 46vw, (min-width: 1400px) 620px, 42vw" width="1536" height="1024" alt="A huge human eye beside a row of colour panels, each one a slice of light we can or can’t see. Headline: Your eyes are a filter." loading="lazy" decoding="async">
+    </picture>
   </button>
   <figcaption><span class="n">12</span> Your eyes are a filter</figcaption>
 </figure>
@@ -444,13 +586,19 @@
 <div class="row">
 <figure class="piece" style="--r:0.7199">
   <button class="open" type="button" id="p-ps-13" data-id="p-ps-13" data-section="ps" data-order="13" data-num="13" data-title="The observer problem" data-alt="A detective-style desk scene: one object lit under a lamp, viewed from several angles at once." data-full="img/psychsync/13-the-observer-problem.webp" data-thumb="img/psychsync/13-the-observer-problem-600.webp" data-w="1064" data-h="1478" aria-label="Open “The observer problem” larger">
-    <img src="img/psychsync/13-the-observer-problem-600.webp" srcset="img/psychsync/13-the-observer-problem-600.webp 432w, img/psychsync/13-the-observer-problem.webp 1064w" sizes="(max-width: 760px) 46vw, (min-width: 1400px) 620px, 42vw" width="1064" height="1478" alt="A detective-style desk scene: one object lit under a lamp, viewed from several angles at once." loading="lazy" decoding="async">
+    <picture>
+      <source media="(max-width: 760px), (hover: none) and (pointer: coarse)" srcset="img/psychsync/13-the-observer-problem-600.webp">
+      <img src="img/psychsync/13-the-observer-problem-600.webp" srcset="img/psychsync/13-the-observer-problem-600.webp 432w, img/psychsync/13-the-observer-problem.webp 1064w" sizes="(max-width: 760px) 46vw, (min-width: 1400px) 620px, 42vw" width="1064" height="1478" alt="A detective-style desk scene: one object lit under a lamp, viewed from several angles at once." loading="lazy" decoding="async">
+    </picture>
   </button>
   <figcaption><span class="n">13</span> The observer problem</figcaption>
 </figure>
 <figure class="piece" style="--r:0.7199">
   <button class="open" type="button" id="p-ps-14" data-id="p-ps-14" data-section="ps" data-order="14" data-num="14" data-title="Ship of Theseus" data-alt="A man sits beside an old wooden ship being rebuilt plank by plank, the question of identity written across the poster." data-full="img/psychsync/14-ship-of-theseus.webp" data-thumb="img/psychsync/14-ship-of-theseus-600.webp" data-w="1064" data-h="1478" aria-label="Open “Ship of Theseus” larger">
-    <img src="img/psychsync/14-ship-of-theseus-600.webp" srcset="img/psychsync/14-ship-of-theseus-600.webp 432w, img/psychsync/14-ship-of-theseus.webp 1064w" sizes="(max-width: 760px) 46vw, (min-width: 1400px) 620px, 42vw" width="1064" height="1478" alt="A man sits beside an old wooden ship being rebuilt plank by plank, the question of identity written across the poster." loading="lazy" decoding="async">
+    <picture>
+      <source media="(max-width: 760px), (hover: none) and (pointer: coarse)" srcset="img/psychsync/14-ship-of-theseus-600.webp">
+      <img src="img/psychsync/14-ship-of-theseus-600.webp" srcset="img/psychsync/14-ship-of-theseus-600.webp 432w, img/psychsync/14-ship-of-theseus.webp 1064w" sizes="(max-width: 760px) 46vw, (min-width: 1400px) 620px, 42vw" width="1064" height="1478" alt="A man sits beside an old wooden ship being rebuilt plank by plank, the question of identity written across the poster." loading="lazy" decoding="async">
+    </picture>
   </button>
   <figcaption><span class="n">14</span> Ship of Theseus</figcaption>
 </figure>
@@ -458,13 +606,19 @@
 <div class="row">
 <figure class="piece" style="--r:1.0000">
   <button class="open" type="button" id="p-ps-15" data-id="p-ps-15" data-section="ps" data-order="15" data-num="15" data-title="The shadow is the real one" data-alt="A boy stands before a mirror whose reflection is a dark shadow with a speech bubble that says maybe." data-full="img/psychsync/15-the-shadow-is-the-real-one.webp" data-thumb="img/psychsync/15-the-shadow-is-the-real-one-600.webp" data-w="1254" data-h="1254" aria-label="Open “The shadow is the real one” larger">
-    <img src="img/psychsync/15-the-shadow-is-the-real-one-600.webp" srcset="img/psychsync/15-the-shadow-is-the-real-one-600.webp 600w, img/psychsync/15-the-shadow-is-the-real-one.webp 1254w" sizes="(max-width: 760px) 46vw, (min-width: 1400px) 620px, 42vw" width="1254" height="1254" alt="A boy stands before a mirror whose reflection is a dark shadow with a speech bubble that says maybe." loading="lazy" decoding="async">
+    <picture>
+      <source media="(max-width: 760px), (hover: none) and (pointer: coarse)" srcset="img/psychsync/15-the-shadow-is-the-real-one-600.webp">
+      <img src="img/psychsync/15-the-shadow-is-the-real-one-600.webp" srcset="img/psychsync/15-the-shadow-is-the-real-one-600.webp 600w, img/psychsync/15-the-shadow-is-the-real-one.webp 1254w" sizes="(max-width: 760px) 46vw, (min-width: 1400px) 620px, 42vw" width="1254" height="1254" alt="A boy stands before a mirror whose reflection is a dark shadow with a speech bubble that says maybe." loading="lazy" decoding="async">
+    </picture>
   </button>
   <figcaption><span class="n">15</span> The shadow is the real one</figcaption>
 </figure>
 <figure class="piece" style="--r:0.8003">
   <button class="open" type="button" id="p-ps-16" data-id="p-ps-16" data-section="ps" data-order="16" data-num="16" data-title="The world loads before you see it" data-alt="A small clay figure walks a storybook path while the castle town ahead is still rendering into view." data-full="img/psychsync/16-the-world-loads-before-you-see-it.webp" data-thumb="img/psychsync/16-the-world-loads-before-you-see-it-600.webp" data-w="1122" data-h="1402" aria-label="Open “The world loads before you see it” larger">
-    <img src="img/psychsync/16-the-world-loads-before-you-see-it-600.webp" srcset="img/psychsync/16-the-world-loads-before-you-see-it-600.webp 480w, img/psychsync/16-the-world-loads-before-you-see-it.webp 1122w" sizes="(max-width: 760px) 46vw, (min-width: 1400px) 620px, 42vw" width="1122" height="1402" alt="A small clay figure walks a storybook path while the castle town ahead is still rendering into view." loading="lazy" decoding="async">
+    <picture>
+      <source media="(max-width: 760px), (hover: none) and (pointer: coarse)" srcset="img/psychsync/16-the-world-loads-before-you-see-it-600.webp">
+      <img src="img/psychsync/16-the-world-loads-before-you-see-it-600.webp" srcset="img/psychsync/16-the-world-loads-before-you-see-it-600.webp 480w, img/psychsync/16-the-world-loads-before-you-see-it.webp 1122w" sizes="(max-width: 760px) 46vw, (min-width: 1400px) 620px, 42vw" width="1122" height="1402" alt="A small clay figure walks a storybook path while the castle town ahead is still rendering into view." loading="lazy" decoding="async">
+    </picture>
   </button>
   <figcaption><span class="n">16</span> The world loads before you see it</figcaption>
 </figure>
@@ -472,13 +626,19 @@
 <div class="row">
 <figure class="piece wide" style="--r:1.2496">
   <button class="open" type="button" id="p-ps-17" data-id="p-ps-17" data-section="ps" data-order="17" data-num="17" data-title="Reality under construction" data-alt="Little clay builders repair a glowing Earth on a workbench in a cosmic workshop." data-full="img/psychsync/17-reality-under-construction.webp" data-thumb="img/psychsync/17-reality-under-construction-600.webp" data-w="1402" data-h="1122" aria-label="Open “Reality under construction” larger">
-    <img src="img/psychsync/17-reality-under-construction-600.webp" srcset="img/psychsync/17-reality-under-construction-600.webp 600w, img/psychsync/17-reality-under-construction.webp 1402w" sizes="(max-width: 760px) 46vw, (min-width: 1400px) 620px, 42vw" width="1402" height="1122" alt="Little clay builders repair a glowing Earth on a workbench in a cosmic workshop." loading="lazy" decoding="async">
+    <picture>
+      <source media="(max-width: 760px), (hover: none) and (pointer: coarse)" srcset="img/psychsync/17-reality-under-construction-600.webp">
+      <img src="img/psychsync/17-reality-under-construction-600.webp" srcset="img/psychsync/17-reality-under-construction-600.webp 600w, img/psychsync/17-reality-under-construction.webp 1402w" sizes="(max-width: 760px) 46vw, (min-width: 1400px) 620px, 42vw" width="1402" height="1122" alt="Little clay builders repair a glowing Earth on a workbench in a cosmic workshop." loading="lazy" decoding="async">
+    </picture>
   </button>
   <figcaption><span class="n">17</span> Reality under construction</figcaption>
 </figure>
 <figure class="piece" style="--r:0.8003">
   <button class="open" type="button" id="p-ps-18" data-id="p-ps-18" data-section="ps" data-order="18" data-num="18" data-title="Memory can be enhanced" data-alt="A girl at a desk daydreams; a thought cloud above her replays a bike ride in soft colours." data-full="img/psychsync/18-memory-can-be-enhanced.webp" data-thumb="img/psychsync/18-memory-can-be-enhanced-600.webp" data-w="1122" data-h="1402" aria-label="Open “Memory can be enhanced” larger">
-    <img src="img/psychsync/18-memory-can-be-enhanced-600.webp" srcset="img/psychsync/18-memory-can-be-enhanced-600.webp 480w, img/psychsync/18-memory-can-be-enhanced.webp 1122w" sizes="(max-width: 760px) 46vw, (min-width: 1400px) 620px, 42vw" width="1122" height="1402" alt="A girl at a desk daydreams; a thought cloud above her replays a bike ride in soft colours." loading="lazy" decoding="async">
+    <picture>
+      <source media="(max-width: 760px), (hover: none) and (pointer: coarse)" srcset="img/psychsync/18-memory-can-be-enhanced-600.webp">
+      <img src="img/psychsync/18-memory-can-be-enhanced-600.webp" srcset="img/psychsync/18-memory-can-be-enhanced-600.webp 480w, img/psychsync/18-memory-can-be-enhanced.webp 1122w" sizes="(max-width: 760px) 46vw, (min-width: 1400px) 620px, 42vw" width="1122" height="1402" alt="A girl at a desk daydreams; a thought cloud above her replays a bike ride in soft colours." loading="lazy" decoding="async">
+    </picture>
   </button>
   <figcaption><span class="n">18</span> Memory can be enhanced</figcaption>
 </figure>
@@ -486,13 +646,19 @@
 <div class="row">
 <figure class="piece wide" style="--r:1.2496">
   <button class="open" type="button" id="p-ps-19" data-id="p-ps-19" data-section="ps" data-order="19" data-num="19" data-title="The chains aren’t locked" data-alt="Clay children hold loose chains in a meadow, realising nothing holds them. Headline: The chains aren’t locked. But we still hold on." data-full="img/psychsync/19-the-chains-arent-locked.webp" data-thumb="img/psychsync/19-the-chains-arent-locked-600.webp" data-w="1402" data-h="1122" aria-label="Open “The chains aren’t locked” larger">
-    <img src="img/psychsync/19-the-chains-arent-locked-600.webp" srcset="img/psychsync/19-the-chains-arent-locked-600.webp 600w, img/psychsync/19-the-chains-arent-locked.webp 1402w" sizes="(max-width: 760px) 46vw, (min-width: 1400px) 620px, 42vw" width="1402" height="1122" alt="Clay children hold loose chains in a meadow, realising nothing holds them. Headline: The chains aren’t locked. But we still hold on." loading="lazy" decoding="async">
+    <picture>
+      <source media="(max-width: 760px), (hover: none) and (pointer: coarse)" srcset="img/psychsync/19-the-chains-arent-locked-600.webp">
+      <img src="img/psychsync/19-the-chains-arent-locked-600.webp" srcset="img/psychsync/19-the-chains-arent-locked-600.webp 600w, img/psychsync/19-the-chains-arent-locked.webp 1402w" sizes="(max-width: 760px) 46vw, (min-width: 1400px) 620px, 42vw" width="1402" height="1122" alt="Clay children hold loose chains in a meadow, realising nothing holds them. Headline: The chains aren’t locked. But we still hold on." loading="lazy" decoding="async">
+    </picture>
   </button>
   <figcaption><span class="n">19</span> The chains aren’t locked</figcaption>
 </figure>
 <figure class="piece wide" style="--r:1.2496">
   <button class="open" type="button" id="p-ps-20" data-id="p-ps-20" data-section="ps" data-order="20" data-num="20" data-title="Everything changes, but we keep scrolling" data-alt="One great tree passes through spring, summer, autumn and winter while the people walking under it look only at their phones." data-full="img/psychsync/20-we-keep-scrolling.webp" data-thumb="img/psychsync/20-we-keep-scrolling-600.webp" data-w="1402" data-h="1122" aria-label="Open “Everything changes, but we keep scrolling” larger">
-    <img src="img/psychsync/20-we-keep-scrolling-600.webp" srcset="img/psychsync/20-we-keep-scrolling-600.webp 600w, img/psychsync/20-we-keep-scrolling.webp 1402w" sizes="(max-width: 760px) 46vw, (min-width: 1400px) 620px, 42vw" width="1402" height="1122" alt="One great tree passes through spring, summer, autumn and winter while the people walking under it look only at their phones." loading="lazy" decoding="async">
+    <picture>
+      <source media="(max-width: 760px), (hover: none) and (pointer: coarse)" srcset="img/psychsync/20-we-keep-scrolling-600.webp">
+      <img src="img/psychsync/20-we-keep-scrolling-600.webp" srcset="img/psychsync/20-we-keep-scrolling-600.webp 600w, img/psychsync/20-we-keep-scrolling.webp 1402w" sizes="(max-width: 760px) 46vw, (min-width: 1400px) 620px, 42vw" width="1402" height="1122" alt="One great tree passes through spring, summer, autumn and winter while the people walking under it look only at their phones." loading="lazy" decoding="async">
+    </picture>
   </button>
   <figcaption><span class="n">20</span> Everything changes, but we keep scrolling</figcaption>
 </figure>
@@ -500,13 +666,19 @@
 <div class="row">
 <figure class="piece wide" style="--r:1.5000">
   <button class="open" type="button" id="p-ps-21" data-id="p-ps-21" data-section="ps" data-order="21" data-num="21" data-title="The mirror hall" data-alt="A small figure sits before a row of glowing arched mirrors, each showing a different inner world." data-full="img/psychsync/21-the-mirror-hall.webp" data-thumb="img/psychsync/21-the-mirror-hall-600.webp" data-w="1536" data-h="1024" aria-label="Open “The mirror hall” larger">
-    <img src="img/psychsync/21-the-mirror-hall-600.webp" srcset="img/psychsync/21-the-mirror-hall-600.webp 600w, img/psychsync/21-the-mirror-hall.webp 1536w" sizes="(max-width: 760px) 46vw, (min-width: 1400px) 620px, 42vw" width="1536" height="1024" alt="A small figure sits before a row of glowing arched mirrors, each showing a different inner world." loading="lazy" decoding="async">
+    <picture>
+      <source media="(max-width: 760px), (hover: none) and (pointer: coarse)" srcset="img/psychsync/21-the-mirror-hall-600.webp">
+      <img src="img/psychsync/21-the-mirror-hall-600.webp" srcset="img/psychsync/21-the-mirror-hall-600.webp 600w, img/psychsync/21-the-mirror-hall.webp 1536w" sizes="(max-width: 760px) 46vw, (min-width: 1400px) 620px, 42vw" width="1536" height="1024" alt="A small figure sits before a row of glowing arched mirrors, each showing a different inner world." loading="lazy" decoding="async">
+    </picture>
   </button>
   <figcaption><span class="n">21</span> The mirror hall</figcaption>
 </figure>
 <figure class="piece" style="--r:0.8003">
   <button class="open" type="button" id="p-ps-22" data-id="p-ps-22" data-section="ps" data-order="22" data-num="22" data-title="The city inside" data-alt="A calm stone face whose open head holds a glowing miniature city." data-full="img/psychsync/22-the-city-inside.webp" data-thumb="img/psychsync/22-the-city-inside-600.webp" data-w="1122" data-h="1402" aria-label="Open “The city inside” larger">
-    <img src="img/psychsync/22-the-city-inside-600.webp" srcset="img/psychsync/22-the-city-inside-600.webp 480w, img/psychsync/22-the-city-inside.webp 1122w" sizes="(max-width: 760px) 46vw, (min-width: 1400px) 620px, 42vw" width="1122" height="1402" alt="A calm stone face whose open head holds a glowing miniature city." loading="lazy" decoding="async">
+    <picture>
+      <source media="(max-width: 760px), (hover: none) and (pointer: coarse)" srcset="img/psychsync/22-the-city-inside-600.webp">
+      <img src="img/psychsync/22-the-city-inside-600.webp" srcset="img/psychsync/22-the-city-inside-600.webp 480w, img/psychsync/22-the-city-inside.webp 1122w" sizes="(max-width: 760px) 46vw, (min-width: 1400px) 620px, 42vw" width="1122" height="1402" alt="A calm stone face whose open head holds a glowing miniature city." loading="lazy" decoding="async">
+    </picture>
   </button>
   <figcaption><span class="n">22</span> The city inside</figcaption>
 </figure>
@@ -514,13 +686,19 @@
 <div class="row">
 <figure class="piece" style="--r:0.7500">
   <button class="open" type="button" id="p-ps-23" data-id="p-ps-23" data-section="ps" data-order="23" data-num="23" data-title="Breaking through" data-alt="A boy pushes out of a cracked white wall into a swirling galaxy." data-full="img/psychsync/23-breaking-through.webp" data-thumb="img/psychsync/23-breaking-through-600.webp" data-w="1086" data-h="1448" aria-label="Open “Breaking through” larger">
-    <img src="img/psychsync/23-breaking-through-600.webp" srcset="img/psychsync/23-breaking-through-600.webp 450w, img/psychsync/23-breaking-through.webp 1086w" sizes="(max-width: 760px) 46vw, (min-width: 1400px) 620px, 42vw" width="1086" height="1448" alt="A boy pushes out of a cracked white wall into a swirling galaxy." loading="lazy" decoding="async">
+    <picture>
+      <source media="(max-width: 760px), (hover: none) and (pointer: coarse)" srcset="img/psychsync/23-breaking-through-600.webp">
+      <img src="img/psychsync/23-breaking-through-600.webp" srcset="img/psychsync/23-breaking-through-600.webp 450w, img/psychsync/23-breaking-through.webp 1086w" sizes="(max-width: 760px) 46vw, (min-width: 1400px) 620px, 42vw" width="1086" height="1448" alt="A boy pushes out of a cracked white wall into a swirling galaxy." loading="lazy" decoding="async">
+    </picture>
   </button>
   <figcaption><span class="n">23</span> Breaking through</figcaption>
 </figure>
 <figure class="piece wide" style="--r:1.2496">
   <button class="open" type="button" id="p-ps-24" data-id="p-ps-24" data-section="ps" data-order="24" data-num="24" data-title="Astral dreams" data-alt="A girl asleep in a cosy lamplit room while a translucent glowing version of her sits up beside the bed." data-full="img/psychsync/24-astral-dreams.webp" data-thumb="img/psychsync/24-astral-dreams-600.webp" data-w="1402" data-h="1122" aria-label="Open “Astral dreams” larger">
-    <img src="img/psychsync/24-astral-dreams-600.webp" srcset="img/psychsync/24-astral-dreams-600.webp 600w, img/psychsync/24-astral-dreams.webp 1402w" sizes="(max-width: 760px) 46vw, (min-width: 1400px) 620px, 42vw" width="1402" height="1122" alt="A girl asleep in a cosy lamplit room while a translucent glowing version of her sits up beside the bed." loading="lazy" decoding="async">
+    <picture>
+      <source media="(max-width: 760px), (hover: none) and (pointer: coarse)" srcset="img/psychsync/24-astral-dreams-600.webp">
+      <img src="img/psychsync/24-astral-dreams-600.webp" srcset="img/psychsync/24-astral-dreams-600.webp 600w, img/psychsync/24-astral-dreams.webp 1402w" sizes="(max-width: 760px) 46vw, (min-width: 1400px) 620px, 42vw" width="1402" height="1122" alt="A girl asleep in a cosy lamplit room while a translucent glowing version of her sits up beside the bed." loading="lazy" decoding="async">
+    </picture>
   </button>
   <figcaption><span class="n">24</span> Astral dreams</figcaption>
 </figure>
@@ -540,19 +718,28 @@
 <div class="row">
 <figure class="piece" style="--r:0.7500">
   <button class="open" type="button" id="p-photo-01" data-id="p-photo-01" data-section="photo" data-order="1" data-num="01" data-title="Under the pines" data-alt="A turquoise river running over pale boulders, seen through low pine branches." data-full="img/photography/01-under-the-pines.webp" data-thumb="img/photography/01-under-the-pines-600.webp" data-w="1800" data-h="2400" aria-label="Open “Under the pines” larger">
-    <img src="img/photography/01-under-the-pines-600.webp" srcset="img/photography/01-under-the-pines-600.webp 450w, img/photography/01-under-the-pines.webp 1800w" sizes="(max-width: 760px) 46vw, (min-width: 1400px) 420px, 30vw" width="1800" height="2400" alt="A turquoise river running over pale boulders, seen through low pine branches." loading="lazy" decoding="async">
+    <picture>
+      <source media="(max-width: 760px), (hover: none) and (pointer: coarse)" srcset="img/photography/01-under-the-pines-600.webp">
+      <img src="img/photography/01-under-the-pines-600.webp" srcset="img/photography/01-under-the-pines-600.webp 450w, img/photography/01-under-the-pines.webp 1800w" sizes="(max-width: 760px) 46vw, (min-width: 1400px) 420px, 30vw" width="1800" height="2400" alt="A turquoise river running over pale boulders, seen through low pine branches." loading="lazy" decoding="async">
+    </picture>
   </button>
   <figcaption><span class="n">01</span> Under the pines</figcaption>
 </figure>
 <figure class="piece" style="--r:0.7500">
   <button class="open" type="button" id="p-photo-02" data-id="p-photo-02" data-section="photo" data-order="2" data-num="02" data-title="After the snowfall" data-alt="A red-brick house with green doors under a thick roof of fresh snow, white mountains behind it." data-full="img/photography/02-after-the-snowfall.webp" data-thumb="img/photography/02-after-the-snowfall-600.webp" data-w="1800" data-h="2400" aria-label="Open “After the snowfall” larger">
-    <img src="img/photography/02-after-the-snowfall-600.webp" srcset="img/photography/02-after-the-snowfall-600.webp 450w, img/photography/02-after-the-snowfall.webp 1800w" sizes="(max-width: 760px) 46vw, (min-width: 1400px) 420px, 30vw" width="1800" height="2400" alt="A red-brick house with green doors under a thick roof of fresh snow, white mountains behind it." loading="lazy" decoding="async">
+    <picture>
+      <source media="(max-width: 760px), (hover: none) and (pointer: coarse)" srcset="img/photography/02-after-the-snowfall-600.webp">
+      <img src="img/photography/02-after-the-snowfall-600.webp" srcset="img/photography/02-after-the-snowfall-600.webp 450w, img/photography/02-after-the-snowfall.webp 1800w" sizes="(max-width: 760px) 46vw, (min-width: 1400px) 420px, 30vw" width="1800" height="2400" alt="A red-brick house with green doors under a thick roof of fresh snow, white mountains behind it." loading="lazy" decoding="async">
+    </picture>
   </button>
   <figcaption><span class="n">02</span> After the snowfall</figcaption>
 </figure>
 <figure class="piece wide" style="--r:1.3333">
   <button class="open" type="button" id="p-photo-03" data-id="p-photo-03" data-section="photo" data-order="3" data-num="03" data-title="Two wings, one ridge" data-alt="Two paragliders drifting in front of a long ridge of snow-capped mountains on a clear blue day." data-full="img/photography/03-two-wings-one-ridge.webp" data-thumb="img/photography/03-two-wings-one-ridge-600.webp" data-w="2400" data-h="1800" aria-label="Open “Two wings, one ridge” larger">
-    <img src="img/photography/03-two-wings-one-ridge-600.webp" srcset="img/photography/03-two-wings-one-ridge-600.webp 600w, img/photography/03-two-wings-one-ridge.webp 2400w" sizes="(max-width: 760px) 46vw, (min-width: 1400px) 420px, 30vw" width="2400" height="1800" alt="Two paragliders drifting in front of a long ridge of snow-capped mountains on a clear blue day." loading="lazy" decoding="async">
+    <picture>
+      <source media="(max-width: 760px), (hover: none) and (pointer: coarse)" srcset="img/photography/03-two-wings-one-ridge-600.webp">
+      <img src="img/photography/03-two-wings-one-ridge-600.webp" srcset="img/photography/03-two-wings-one-ridge-600.webp 600w, img/photography/03-two-wings-one-ridge.webp 2400w" sizes="(max-width: 760px) 46vw, (min-width: 1400px) 420px, 30vw" width="2400" height="1800" alt="Two paragliders drifting in front of a long ridge of snow-capped mountains on a clear blue day." loading="lazy" decoding="async">
+    </picture>
   </button>
   <figcaption><span class="n">03</span> Two wings, one ridge</figcaption>
 </figure>
@@ -560,19 +747,28 @@
 <div class="row">
 <figure class="piece" style="--r:0.7500">
   <button class="open" type="button" id="p-photo-04" data-id="p-photo-04" data-section="photo" data-order="4" data-num="04" data-title="Winter sun" data-alt="A weathered wooden house with a snow-covered slate roof, the winter sun blazing above the peaks." data-full="img/photography/04-winter-sun.webp" data-thumb="img/photography/04-winter-sun-600.webp" data-w="1800" data-h="2400" aria-label="Open “Winter sun” larger">
-    <img src="img/photography/04-winter-sun-600.webp" srcset="img/photography/04-winter-sun-600.webp 450w, img/photography/04-winter-sun.webp 1800w" sizes="(max-width: 760px) 46vw, (min-width: 1400px) 420px, 30vw" width="1800" height="2400" alt="A weathered wooden house with a snow-covered slate roof, the winter sun blazing above the peaks." loading="lazy" decoding="async">
+    <picture>
+      <source media="(max-width: 760px), (hover: none) and (pointer: coarse)" srcset="img/photography/04-winter-sun-600.webp">
+      <img src="img/photography/04-winter-sun-600.webp" srcset="img/photography/04-winter-sun-600.webp 450w, img/photography/04-winter-sun.webp 1800w" sizes="(max-width: 760px) 46vw, (min-width: 1400px) 420px, 30vw" width="1800" height="2400" alt="A weathered wooden house with a snow-covered slate roof, the winter sun blazing above the peaks." loading="lazy" decoding="async">
+    </picture>
   </button>
   <figcaption><span class="n">04</span> Winter sun</figcaption>
 </figure>
 <figure class="piece" style="--r:0.7500">
   <button class="open" type="button" id="p-photo-05" data-id="p-photo-05" data-section="photo" data-order="5" data-num="05" data-title="Into the valley" data-alt="Snow peaks at the end of a pine valley, bare winter trees in front, big clouds overhead." data-full="img/photography/05-into-the-valley.webp" data-thumb="img/photography/05-into-the-valley-600.webp" data-w="1800" data-h="2400" aria-label="Open “Into the valley” larger">
-    <img src="img/photography/05-into-the-valley-600.webp" srcset="img/photography/05-into-the-valley-600.webp 450w, img/photography/05-into-the-valley.webp 1800w" sizes="(max-width: 760px) 46vw, (min-width: 1400px) 420px, 30vw" width="1800" height="2400" alt="Snow peaks at the end of a pine valley, bare winter trees in front, big clouds overhead." loading="lazy" decoding="async">
+    <picture>
+      <source media="(max-width: 760px), (hover: none) and (pointer: coarse)" srcset="img/photography/05-into-the-valley-600.webp">
+      <img src="img/photography/05-into-the-valley-600.webp" srcset="img/photography/05-into-the-valley-600.webp 450w, img/photography/05-into-the-valley.webp 1800w" sizes="(max-width: 760px) 46vw, (min-width: 1400px) 420px, 30vw" width="1800" height="2400" alt="Snow peaks at the end of a pine valley, bare winter trees in front, big clouds overhead." loading="lazy" decoding="async">
+    </picture>
   </button>
   <figcaption><span class="n">05</span> Into the valley</figcaption>
 </figure>
 <figure class="piece" style="--r:0.7500">
   <button class="open" type="button" id="p-photo-06" data-id="p-photo-06" data-section="photo" data-order="6" data-num="06" data-title="Footprints" data-alt="Fresh snow full of footprints in front of an old wooden house, white mountains behind it." data-full="img/photography/06-footprints.webp" data-thumb="img/photography/06-footprints-600.webp" data-w="1800" data-h="2400" aria-label="Open “Footprints” larger">
-    <img src="img/photography/06-footprints-600.webp" srcset="img/photography/06-footprints-600.webp 450w, img/photography/06-footprints.webp 1800w" sizes="(max-width: 760px) 46vw, (min-width: 1400px) 420px, 30vw" width="1800" height="2400" alt="Fresh snow full of footprints in front of an old wooden house, white mountains behind it." loading="lazy" decoding="async">
+    <picture>
+      <source media="(max-width: 760px), (hover: none) and (pointer: coarse)" srcset="img/photography/06-footprints-600.webp">
+      <img src="img/photography/06-footprints-600.webp" srcset="img/photography/06-footprints-600.webp 450w, img/photography/06-footprints.webp 1800w" sizes="(max-width: 760px) 46vw, (min-width: 1400px) 420px, 30vw" width="1800" height="2400" alt="Fresh snow full of footprints in front of an old wooden house, white mountains behind it." loading="lazy" decoding="async">
+    </picture>
   </button>
   <figcaption><span class="n">06</span> Footprints</figcaption>
 </figure>
@@ -580,19 +776,28 @@
 <div class="row">
 <figure class="piece" style="--r:0.9867">
   <button class="open" type="button" id="p-photo-07" data-id="p-photo-07" data-section="photo" data-order="7" data-num="07" data-title="Evening flight" data-alt="Paragliders drifting near a low sun over a hazy valley, a small farmhouse and fields below." data-full="img/photography/07-evening-flight.webp" data-thumb="img/photography/07-evening-flight-600.webp" data-w="2368" data-h="2400" aria-label="Open “Evening flight” larger">
-    <img src="img/photography/07-evening-flight-600.webp" srcset="img/photography/07-evening-flight-600.webp 592w, img/photography/07-evening-flight.webp 2368w" sizes="(max-width: 760px) 46vw, (min-width: 1400px) 420px, 30vw" width="2368" height="2400" alt="Paragliders drifting near a low sun over a hazy valley, a small farmhouse and fields below." loading="lazy" decoding="async">
+    <picture>
+      <source media="(max-width: 760px), (hover: none) and (pointer: coarse)" srcset="img/photography/07-evening-flight-600.webp">
+      <img src="img/photography/07-evening-flight-600.webp" srcset="img/photography/07-evening-flight-600.webp 592w, img/photography/07-evening-flight.webp 2368w" sizes="(max-width: 760px) 46vw, (min-width: 1400px) 420px, 30vw" width="2368" height="2400" alt="Paragliders drifting near a low sun over a hazy valley, a small farmhouse and fields below." loading="lazy" decoding="async">
+    </picture>
   </button>
   <figcaption><span class="n">07</span> Evening flight</figcaption>
 </figure>
 <figure class="piece" style="--r:0.7500">
   <button class="open" type="button" id="p-photo-08" data-id="p-photo-08" data-section="photo" data-order="8" data-num="08" data-title="The light breaks" data-alt="Sun breaking through heavy clouds over layered green hills." data-full="img/photography/08-the-light-breaks.webp" data-thumb="img/photography/08-the-light-breaks-600.webp" data-w="1080" data-h="1440" aria-label="Open “The light breaks” larger">
-    <img src="img/photography/08-the-light-breaks-600.webp" srcset="img/photography/08-the-light-breaks-600.webp 450w, img/photography/08-the-light-breaks.webp 1080w" sizes="(max-width: 760px) 46vw, (min-width: 1400px) 420px, 30vw" width="1080" height="1440" alt="Sun breaking through heavy clouds over layered green hills." loading="lazy" decoding="async">
+    <picture>
+      <source media="(max-width: 760px), (hover: none) and (pointer: coarse)" srcset="img/photography/08-the-light-breaks-600.webp">
+      <img src="img/photography/08-the-light-breaks-600.webp" srcset="img/photography/08-the-light-breaks-600.webp 450w, img/photography/08-the-light-breaks.webp 1080w" sizes="(max-width: 760px) 46vw, (min-width: 1400px) 420px, 30vw" width="1080" height="1440" alt="Sun breaking through heavy clouds over layered green hills." loading="lazy" decoding="async">
+    </picture>
   </button>
   <figcaption><span class="n">08</span> The light breaks</figcaption>
 </figure>
 <figure class="piece" style="--r:0.7500">
   <button class="open" type="button" id="p-photo-09" data-id="p-photo-09" data-section="photo" data-order="9" data-num="09" data-title="Still water" data-alt="A white domed building with turrets mirrored perfectly in a still pool under a deep blue sky." data-full="img/photography/09-still-water.webp" data-thumb="img/photography/09-still-water-600.webp" data-w="1080" data-h="1440" aria-label="Open “Still water” larger">
-    <img src="img/photography/09-still-water-600.webp" srcset="img/photography/09-still-water-600.webp 450w, img/photography/09-still-water.webp 1080w" sizes="(max-width: 760px) 46vw, (min-width: 1400px) 420px, 30vw" width="1080" height="1440" alt="A white domed building with turrets mirrored perfectly in a still pool under a deep blue sky." loading="lazy" decoding="async">
+    <picture>
+      <source media="(max-width: 760px), (hover: none) and (pointer: coarse)" srcset="img/photography/09-still-water-600.webp">
+      <img src="img/photography/09-still-water-600.webp" srcset="img/photography/09-still-water-600.webp 450w, img/photography/09-still-water.webp 1080w" sizes="(max-width: 760px) 46vw, (min-width: 1400px) 420px, 30vw" width="1080" height="1440" alt="A white domed building with turrets mirrored perfectly in a still pool under a deep blue sky." loading="lazy" decoding="async">
+    </picture>
   </button>
   <figcaption><span class="n">09</span> Still water</figcaption>
 </figure>

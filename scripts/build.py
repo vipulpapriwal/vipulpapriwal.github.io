@@ -80,9 +80,15 @@ def figure(it, sid, sizes):
     title = esc(it["title"])
     alt = esc(it["alt"])
     srcset = f"{esc(it['thumb'])} {tw}w, {esc(it['web'])} {w}w"
+    # Phones and touch screens only get the 600px file. Desktops keep the srcset,
+    # so a large screen can still choose the full file when the slot needs it.
+    phone = "(max-width: 760px), (hover: none) and (pointer: coarse)"
     return f"""<figure class="piece{wide}" style="--r:{ratio}">
   <button class="open" type="button" id="{pid}" data-id="{pid}" data-section="{sid}" data-order="{it['order']}" data-num="{num}" data-title="{title}" data-alt="{alt}" data-full="{esc(it['web'])}" data-thumb="{esc(it['thumb'])}" data-w="{w}" data-h="{h}" aria-label="Open “{title}” larger">
-    <img src="{esc(it['thumb'])}" srcset="{srcset}" sizes="{sizes}" width="{w}" height="{h}" alt="{alt}" loading="lazy" decoding="async">
+    <picture>
+      <source media="{phone}" srcset="{esc(it['thumb'])}">
+      <img src="{esc(it['thumb'])}" srcset="{srcset}" sizes="{sizes}" width="{w}" height="{h}" alt="{alt}" loading="lazy" decoding="async">
+    </picture>
   </button>
   <figcaption><span class="n">{num}</span> {title}</figcaption>
 </figure>"""
@@ -192,7 +198,8 @@ def main():
 <a class="skip" href="#main">Skip to the work</a>
 <header class="bar">
   <a class="mark" href="#top" aria-label="VP, Vipul Papriwal, back to top">VP</a>
-  <nav aria-label="Sections"><ul><li><a href="#ebg"><span>01</span> eBhagavadGeeta</a></li><li><a href="#bh"><span>02</span> bhāratamverse</a></li><li><a href="#ps"><span>03</span> Psych Sync</a></li><li><a href="#photo"><span>04</span> Photography</a></li><li><a href="#about">About</a></li><li><a href="#contact">Contact</a></li></ul></nav>
+  <button type="button" class="menu-btn" aria-expanded="false" aria-controls="section-nav">Menu</button>
+  <nav id="section-nav" aria-label="Sections"><ul><li><a href="#ebg"><span>01</span> eBhagavadGeeta</a></li><li><a href="#bh"><span>02</span> bhāratamverse</a></li><li><a href="#ps"><span>03</span> Psych Sync</a></li><li><a href="#photo"><span>04</span> Photography</a></li><li><a href="#about">About</a></li><li><a href="#contact">Contact</a></li></ul></nav>
   <div class="view-toggle" role="group" aria-label="3D gallery / Grid">
     <button type="button" id="view-grid" aria-pressed="true">Grid</button>
     <button type="button" id="view-3d" aria-pressed="false">3D gallery</button>

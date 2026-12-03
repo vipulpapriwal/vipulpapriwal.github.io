@@ -6,6 +6,7 @@
   const gridBtn = document.getElementById("view-grid");
   const threeBtn = document.getElementById("view-3d");
   const status = document.getElementById("view-status");
+  const menuBtn = document.querySelector(".menu-btn");
   const KEY = "vp-view";
   let gallery = null;
   let starting = null;
@@ -14,6 +15,11 @@
   let restoring = false;
   let modeIs3d = false;
   let viewToken = 0;
+  let returnY = 0;
+  // Phones and other small or touch screens stay on the grid. The switch is hidden,
+  // and gallery3d.js (which pulls in three.js) is never imported.
+  const gridOnlyQuery = matchMedia("(max-width: 760px), (hover: none) and (pointer: coarse)");
+  const gridOnly = () => gridOnlyQuery.matches;
 
   const viewImg = document.createElement("img");
   viewImg.alt = "";
@@ -66,9 +72,21 @@
     if (!btn) return;
     opener = btn;
     show(btn);
-    if (!dlg.open) dlg.showModal();
+    if (!dlg.open) {
+      returnY = window.scrollY;
+      dlg.showModal();
+    }
     dlg.querySelector(".lb-close").focus();
     if (modeIs3d && gallery) gallery.open(btn.dataset.id);
+  }
+
+  function stayPut(y) {
+    if (Math.abs(window.scrollY - y) <= 2) return;
+    const root = document.documentElement;
+    const prev = root.style.scrollBehavior;
+    root.style.scrollBehavior = "auto";
+    window.scrollTo(0, y);
+    root.style.scrollBehavior = prev;
   }
 
   buttons.forEach((btn) => btn.addEventListener("click", () => openPiece(btn)));
@@ -79,11 +97,13 @@
     if (event.target === dlg) dlg.close();
   });
   dlg.addEventListener("close", () => {
+    const y = returnY;
     restoring = true;
     if (modeIs3d && gallery) gallery.back();
     opener?.focus({ preventScroll: true });
     restoring = false;
-    window.scrollTo(0, 0);
+    stayPut(y);
+    requestAnimationFrame(() => stayPut(y));
   });
   dlg.addEventListener("keydown", (event) => {
     if (event.key === "ArrowLeft") {
@@ -179,6 +199,7 @@
   }
 
   function canAuto() {
+    if (gridOnly()) return false;
     const choice = stored();
     if (choice === "grid") return false;
     if (!webgl2()) return false;
@@ -202,6 +223,7 @@
   }
 
   async function start3d(auto) {
+    if (gridOnly()) return null;
     if (gallery || starting) return starting;
     if (!webgl2()) {
       status.textContent = "This browser can’t open the 3D gallery. The grid stays.";
@@ -264,10 +286,38 @@
     status.textContent = "";
   });
   threeBtn.addEventListener("click", async () => {
-    if (modeIs3d) return;
+    if (modeIs3d || gridOnly()) return;
     remember("3d");
     const ok = await start3d(false);
     if (!ok) remember("grid");
+  });
+
+  function setMenu(open) {
+    if (!menuBtn) return;
+    menuBtn.setAttribute("aria-expanded", open ? "true" : "false");
+    menuBtn.textContent = open ? "Close" : "Menu";
+    document.body.classList.toggle("menu-open", open);
+  }
+  menuBtn?.addEventListener("click", () => {
+    setMenu(menuBtn.getAttribute("aria-expanded") !== "true");
+  });
+  document.getElementById("section-nav")?.addEventListener("click", (event) => {
+    if (event.target.closest("a")) setMenu(false);
+  });
+  document.addEventListener("click", (event) => {
+    if (!document.body.classList.contains("menu-open")) return;
+    if (event.target.closest(".bar")) return;
+    setMenu(false);
+  });
+  document.addEventListener("keydown", (event) => {
+    if (event.key === "Escape" && document.body.classList.contains("menu-open") && !dlg.open) {
+      setMenu(false);
+      menuBtn?.focus();
+    }
+  });
+  gridOnlyQuery.addEventListener("change", () => {
+    if (gridOnly()) stop3d(false);
+    syncBar();
   });
 
   window.addEventListener("load", () => {
